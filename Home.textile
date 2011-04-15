@@ -1,1 +1,1 @@
-Welcome to the roundhouse wiki!
+RoundhousE documentation definitely needs some love. With each release is a fully functioning sample for SQL Server. It shows off many of the features of RH.  You can also see here for any updates: [[http://projectroundhouse.org]]
