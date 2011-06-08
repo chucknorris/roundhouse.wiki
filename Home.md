@@ -11,7 +11,10 @@ RoundhousE integrates with the following database types:
 * Oracle
 * MySQL (coming very soon)
 
+## Mailing List
+There is a mailing list that encompasses all of the ChuckNorrisFramework - [[http://groups.google.com/group/chucknorrisframework]]
 
+## More Documentation
 RoundhousE documentation definitely needs some love. With each release is a fully functioning sample for SQL Server. It shows off many of the features of RH.  You can also see here for any updates: [[http://projectroundhouse.org]]
 
 Until this thing is rocking check out the documentation here - [[https://github.com/chucknorris/roundhouse/tree/master/docs]]
