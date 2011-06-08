@@ -1,0 +1,10 @@
+# Project RoundhousE
+***
+### "Professional Database Versioning and Change Management"  
+RoundhousE is an automated database deployment (change management) system that allows you to use your current idioms and gain much more.
+
+It seeks to solve both maintenance concerns and ease of deployment. We follow some of the same idioms as other database management systems (SQL scripts), but we are different in that we think about future maintenance concerns. We want to always apply certain scripts (anything stateless like functions, views, stored procedures, and permissions), so we don’t have to throw everything into our change scripts. This seeks to solves future source control concerns. How sweet is it when you can version the database according to your current source control version?
+
+RoundhousE documentation definitely needs some love. With each release is a fully functioning sample for SQL Server. It shows off many of the features of RH.  You can also see here for any updates: [[http://projectroundhouse.org]]
+
+Until this thing is rocking check out the documentation here - [[https://github.com/chucknorris/roundhouse/tree/master/docs]]
