@@ -1,5 +1,4 @@
 # Project RoundhousE
-***
 ### "Professional Database Versioning and Change Management"  
 RoundhousE is an automated database deployment (change management) system that allows you to use your current idioms and gain much more.
 
