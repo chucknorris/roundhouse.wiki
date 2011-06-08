@@ -6,7 +6,8 @@ It seeks to solve both maintenance concerns and ease of deployment. We follow so
 
 ##What is RoundhousE?
 RoundhousE is a database migrations engine that uses plain old sql to migrate a database.  
-RoundhousE integrates with the following database types:  
+RoundhousE integrates with the following database types: 
+ 
 * SQLServer 2000/2005/2008 including express editions  
 * Oracle  
 * MySQL (coming very soon)  
