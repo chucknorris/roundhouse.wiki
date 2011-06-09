@@ -9,7 +9,7 @@ RoundhousE is a database migrations engine that uses plain old sql to migrate a 
 RoundhousE integrates with the following database types: 
  
 * SQLServer 2000/2005/2008 including express editions  
-* [[Oracle]] 
+* [[Oracle]] 9i/10g/11g
 * MySQL (coming very soon)  
   
 ## Mailing List
