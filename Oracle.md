@@ -3,6 +3,7 @@ RoundhousE integrates with Oracle.
 ## Batch Splits
 Put a ; on a single line where you want to split and it will work.
 ### Batch split example
+The following ; would cause a batch split:
 ```sql
 CREATE TABLE Timmy
 (
@@ -12,7 +13,8 @@ CREATE TABLE Timmy
 ;
 ALTER TABLE Timmy ADD (PRIMARY KEY(id))
 ```
-Not split
+
+None of the following statement is split:
 ```sql
 begin
 Insert into Table (column1,column2) values (value1,value2);
