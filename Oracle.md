@@ -13,11 +13,11 @@ CREATE TABLE Timmy
 ALTER TABLE Timmy ADD (PRIMARY KEY(id))
 ```
 Not split
-````sql
+```sql
 begin
 Insert into Table (column1,column2) values (value1,value2);
 Insert into Table (column1,column2) values (value1,value2);
 Insert into Table (column1,column2) values (value1,value2);
 Insert into Table (column1,column2) values (value1,value2);
 end;
-````
+```
