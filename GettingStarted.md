@@ -139,7 +139,7 @@ Looking for Permission scripts in "C:\code\roundhouse\code_drop\sample\deploymen
  Skipped TEST.GrantRobDataReaderDataWriterPermissions.ENV.sql - No changes were found to run.
 ```
 
-RH then looks through the scripts folders and executes scripts. Let’s break that down a bit.  
+RH then looks through the scripts folders and executes scripts. Let's break that down a bit.  
 
 #####Up - DML/DDL Updates  
 ```
@@ -149,11 +149,11 @@ Looking for Update scripts in "C:\code\roundhouse\code_drop\sample\deployment\..
  Running 0001_CreateTables_NH.sql on (local) - TestRoundhousE.
  Running 0002_ChangeTable.sql on (local) - TestRoundhousE.
  Running 0003_TestBatchSplitter.sql on (local) - TestRoundhousE.
- ```
+```
 
 The UP folder (folder name is configurable) and subfolders is where you put your schema changes and database insert scripts. This is a one time only folder. That means once you have run a script here, if RH detects the file has changed (even so much as a space) it will shut down and report errors. Of course there is a configuration that will allow you to just warn on one time script changes (check the configuration section of the documentation).  
 Notice the file naming convention here. 0001 comes prior to 0002. RH runs files in the order it finds them. The convention is to start all scripts with a nice long numeric sequence.  
-
+  
 #####Run First After Up – Any time scripts that need to run out of order
 ```
 Looking for Run First After Update scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\runFirstAfterUp".
