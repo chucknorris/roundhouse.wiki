@@ -154,7 +154,7 @@ Looking for Update scripts in "C:\code\roundhouse\code_drop\sample\deployment\..
 The UP folder (folder name is configurable) and subfolders is where you put your schema changes and database insert scripts. This is a one time only folder. That means once you have run a script here, if RH detects the file has changed (even so much as a space) it will shut down and report errors. Of course there is a configuration that will allow you to just warn on one time script changes (check the configuration section of the documentation).  
 Notice the file naming convention here. 0001 comes prior to 0002. RH runs files in the order it finds them. The convention is to start all scripts with a nice long numeric sequence.  
   
-#####Run First After Up – Any time scripts that need to run out of order
+#####Run First After Up - Any time scripts that need to run out of order
 ```
 Looking for Run First After Update scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\runFirstAfterUp".
 --------------------------------------------------
@@ -197,9 +197,9 @@ Looking for Run after Other Anytime Scripts scripts in "C:\code\roundhouse\code_
  Running createFiveItems.sql on (local) - TestRoundhousE.
 --------------------------------------------------
 ```
-This folder exists to allow you to run scripts after you have set up your anytime scripts  (folder name is configurable). It’s pretty open what you put in here, but remember that it is still an anytime folder.  
+This folder exists to allow you to run scripts after you have set up your anytime scripts  (folder name is configurable). It's pretty open what you put in here, but remember that it is still an anytime folder.  
 
-#####Permissions – Run Every Time
+#####Permissions - Run Every Time
 ```
 Looking for Permission scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\permissions". These scripts will run every time.
 --------------------------------------------------
@@ -212,7 +212,7 @@ Looking for Permission scripts in "C:\code\roundhouse\code_drop\sample\deploymen
  Skipped TEST.GrantRobDataReaderDataWriterPermissions.ENV.sql - No changes were found to run.
 ```
 Permissions scripts are found in a permissions folder (name is configurable) and subfolders. If you have any that need to run prior to others, make sure they are alphabetically first before the dependent scripts.  
-Permissions may contain auto-wiring of permissions, so they are run every time. This is pretty interesting. We have a set of permissions scripts here. One called LOCAL.something.ENV.sql and another called TEST.something.ENV.sql. Only one of these runs based on the environment we are in. Yes, RH is environment aware (as long as you provide it in the configuration). If you take a look at these scripts again, one is called LOCAL.something.ENV.sql and the other is called TEST.something.ENV.sql. It’s the “.ENV.” that tells RH that it is an environment file. Now RH starts looking for a match in the name of the file to the environment it is in.  
+Permissions may contain auto-wiring of permissions, so they are run every time. This is pretty interesting. We have a set of permissions scripts here. One called LOCAL.something.ENV.sql and another called TEST.something.ENV.sql. Only one of these runs based on the environment we are in. Yes, RH is environment aware (as long as you provide it in the configuration). If you take a look at these scripts again, one is called LOCAL.something.ENV.sql and the other is called TEST.something.ENV.sql. It's the ".ENV." that tells RH that it is an environment file. Now RH starts looking for a match in the name of the file to the environment it is in.  
 
 ####Post Run Information Stage
 ```
