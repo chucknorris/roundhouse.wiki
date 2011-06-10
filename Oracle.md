@@ -29,4 +29,19 @@ end;
 We did not get Oracle working correctly over Windows Authentication yet. But you can use tnsless connections to provide to RoundhousE.
 
 ###ConnectionString example
+```
 Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=_SERVERNAME_)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=_SERVICENAME_)));User Id=_DatabaseName_;Password=_DatabaseName_;Pooling=False;Persist Security Info=false
+```
+
+## No transactional support for Oracle
+###Auto Commit DDL
+Oracle has the behavior of implicitly committing transactions before and after executing [DDL](http://www.orafaq.com/faq/what_are_the_difference_between_ddl_dml_and_dcl_commands) statements.
+
+For more info: [Oracle 9i SQL versus Standard SQL](http://infolab.stanford.edu/~ullman/fcdb/oracle/or-nonstandard.html#transactions)
+
+So if you try to execute roundhouse with transaction support against an Oracle db, RH will tell this is not supported.
+
+###RoundhousE_ScriptsRunError is very usefull on Oracle
+RoundhousE will throw an error on the script that fails. And because Oracle migrations can't happen in a transaction, all previous scripts are executed and logged into the table Roundhouse_ScriptsRun. The last record in this table is the last succesfull executed script. The faling script, eventually split up in multiple parts by ; is logged in the RoundhousE_ScriptsRunError table. The column erroneous_part_of_script contains the failing part. So you know what was executed and what wasn't to fix the issue.
+
+Our advice is to test your migrations in your builds and multiple environments to avoid this.
