@@ -22,4 +22,16 @@ The sample is run against SQL Server 2005/2008 (and it works with express as wel
 
 1.  Run LOCAL.DBDeployment.bat.  
 ![Information Stage](images/rh_start.png "RH information stage - displays rh version, what server/database it will deploy to, and where it is going to look for migration scripts")  
-1.  Press {Enter}. Notice all of the things it does. It just created our database, versioned it, then applied all of the database scripts (marking them as part of this version). Then it saved the output of what it ran to a folder.
+1.  Press {Enter}. Notice all of the things it does. It just created our database, versioned it, then applied all of the database scripts (marking them as part of this version). Then it saved the output of what it ran to a folder.  
+![RH Run Log Part 1](images/rh_firsthalf.png "first half of the migration run log")  
+![RH Run Log Part 2](images/rh_finish.png "second half of the migration run log")  
+
+###Roundhouse Change Drop Folder
+Notice how it ended telling us there was a folder where it put all of the changes it made. Let’s head there.  
+Below is the output folder. The structure of the output folder is databasename\server\yyyyMMdd_HHmmss_ffff.  
+ 
+![Roundhouse Output Folder](images/RunOutput.png "Notice the folder structure") 
+The convention here is the common application data folder on a machine followed by RoundhousE. Then we have a folder for the particular database followed by the instance. The actual folder we drop the changes into are YYYYMMDD_HHmmss_fractions. Hence the one in the picture was run on 06/07/2011 at 21:54:37 with so many fractions of a second.  
+In the folder we see two things:  
+![Run Output Folder contains items it ran and the change log](images/RunOutput2.png "The run output folder contains items it ran and the migration change log")  
+  
