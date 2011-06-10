@@ -1,5 +1,8 @@
 # Oracle
-RoundhousE integrates with Oracle.
+RoundhousE integrates with Oracle.  
+
+##Prerequisites
+To be able to run RH with Oracle, the additional prerequisite of having oracle client tools installed is required.  
 
 ## Batch Splits
 Put a ; on a single line where you want to split and it will work.
