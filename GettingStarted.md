@@ -35,7 +35,7 @@ The convention here is the common application data folder on a machine followed 
 In the folder we see two things:  
 ![Run Output Folder contains items it ran and the change log](images/RunOutput2.png "The run output folder contains items it ran and the migration change log")  
 The migration log (roundhouse.changes.log) and the actual sql files that it ran get dropped into the itemsRan folder.  
-![First Migration itemsRan folder items](images/RhOutputFolders.png "this is what's in the itemsRan folder on first migration")
+![First Migration itemsRan folder items](images/RhOutputFolders.png "this is what's in the itemsRan folder on first migration")  
 You can see that on a first time run, it's pretty much a mirror of what you have in your sql migrations folder.
   
 Let's take a look at that change log file more in depth.  
@@ -51,3 +51,90 @@ Please press enter when ready to kick...
 ```
 
 The first thing you notice is that it tells you is the version and what server and what database it is going to run on. The database does not have to exist prior to run for SQL Server. It will create it automatically. Then it mentions where it is going to look for scripts. Next and slightly important, when it is in interactive mode (the default), it stops and gives you the opportunity to double check to be sure this is correct.  
+
+####Creation Stage
+
+```
+==================================================
+Setup, Backup, Create/Restore/Drop
+==================================================
+Creating TestRoundhousE database on (local) server if it doesn't exist.
+==================================================
+RoundhousE Structure
+==================================================
+ Running database type specific tasks.
+ Creating RoundhousE schema if it doesn't exist.
+ Creating [Version] table if it doesn't exist.
+ Creating [ScriptsRun] table if it doesn't exist.
+ Creating [ScriptsRunErrors] table if it doesn't exist.
+```
+
+Now it creates the database if it doesn’t exist (you can configure a custom database creation script if you don’t like the default). Then it creates its schema (schema name is configurable) and three roundhouse tables for keeping track of changes and migration errors. Version (table name is configurable) is where it keeps track of versioning. The ScriptsRun table (which has a foreign key back to Version, name is configurable) is where it notes what files have run with every migration. The ScriptsRunErrors table (name is configurable) is where you can get to the actual error that has occurred.  
+
+####Versioning Stage
+
+```
+==================================================
+Versioning
+==================================================
+ Attempting to resolve version from C:\code\roundhouse\code_drop\sample\deployment\_BuildInfo.xml using //buildInfo/version.
+ Found version 0.8.0.305 from C:\code\roundhouse\code_drop\sample\deployment\_BuildInfo.xml.
+ Migrating TestRoundhousE from version 0 to 0.8.0.305.
+ Versioning TestRoundhousE database with version 0.8.0.305 based on http://roundhouse.googlecode.com/svn.
+```
+
+Versioning is very important and done exactly how you want to do versioning. RH has a convention that you provide it the version number through an XML file (and an xpath to the version) or a DLL file (uses the file version). The other thing it wants to know is the repository path (if provided). It is preferred that you version based on the same way you version your code. In this sample, versioning is done with source control revisions as the last number in the version. Notice that RH is looking at an XML file and XPath for versioning. As mentioned it can also use a DLL. It is intelligent enough to know the difference based on the file name from the configuration.  
+
+```
+==================================================
+Versioning
+==================================================
+Attempting to resolve assembly file version from C:\code\roundhouse\code_drop\RoundhousE\lib\roundhouse.dll. 
+Found version 0.8.0.305 from C:\code\roundhouse\code_drop\RoundhousE\lib\roundhouse.dll.
+ Migrating TestRoundhousE from version 0 to 0.8.0.305.
+ Versioning TestRoundhousE database with version 0.8.0.305 based on http://roundhouse.googlecode.com/svn.
+```
+
+####Migrations Stage
+Migrating your database from one state to another is the most important stage in RH. It follows a particular order.  
+```
+==================================================
+Migration Scripts
+==================================================
+Looking for Update scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\up". These should be one time only scripts.
+--------------------------------------------------
+ Running 0001_CreateTables.sql on (local) - TestRoundhousE.
+ Running 0001_CreateTables_NH.sql on (local) - TestRoundhousE.
+ Running 0002_ChangeTable.sql on (local) - TestRoundhousE.
+ Running 0003_TestBatchSplitter.sql on (local) - TestRoundhousE.
+--------------------------------------------------
+Looking for Run First After Update scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\runFirstAfterUp".
+--------------------------------------------------
+--------------------------------------------------
+Looking for Function scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\functions".
+--------------------------------------------------
+ Running ufn_GetDate.sql on (local) - TestRoundhousE.
+--------------------------------------------------
+Looking for View scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\views".
+--------------------------------------------------
+ Running vw_Dude.sql on (local) - TestRoundhousE.
+--------------------------------------------------
+Looking for Stored Procedure scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\sprocs".
+--------------------------------------------------
+ Running usp_GetDate.sql on (local) - TestRoundhousE.
+ Running usp_SelectTimmy.sql on (local) - TestRoundhousE.
+--------------------------------------------------
+Looking for Run after Other Anytime Scripts scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\runAfterOtherAnyTimeScripts".
+--------------------------------------------------
+ Running createFiveItems.sql on (local) - TestRoundhousE.
+--------------------------------------------------
+Looking for Permission scripts in "C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE\permissions". These scripts will run every time.
+--------------------------------------------------
+ Running 0001_AppRole.sql on (local) - TestRoundhousE.
+ Running 0002_AppReadOnlyRole.sql on (local) - TestRoundhousE.
+ Running 0003_AppPermissionsWiring.sql on (local) - TestRoundhousE.
+ LOCAL.GrantRobDataReaderDataWriterPermissions.ENV.sql is an environment file. We are in the LOCAL environment. This will run based on this check.
+ Running LOCAL.GrantRobDataReaderDataWriterPermissions.ENV.sql on (local) - TestRoundhousE.
+ TEST.GrantRobDataReaderDataWriterPermissions.ENV.sql is an environment file. We are in the LOCAL environment. This will NOT run based on this check.
+ Skipped TEST.GrantRobDataReaderDataWriterPermissions.ENV.sql - No changes were found to run.
+```
