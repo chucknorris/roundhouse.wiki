@@ -1,5 +1,6 @@
 # Oracle
-RoundhousE integrates with Oracle. 
+RoundhousE integrates with Oracle.
+
 ## Batch Splits
 Put a ; on a single line where you want to split and it will work.
 ### Batch split example
@@ -23,3 +24,9 @@ Insert into Table (column1,column2) values (value1,value2);
 Insert into Table (column1,column2) values (value1,value2);
 end;
 ```
+
+## ConnectionString
+We did not get Oracle working correctly over Windows Authentication yet. But you can use tnsless connections to provide to RoundhousE.
+
+###ConnectionString example
+Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=_SERVERNAME_)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=_SERVICENAME_)));User Id=_DatabaseName_;Password=_DatabaseName_;Pooling=False;Persist Security Info=false
