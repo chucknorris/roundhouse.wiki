@@ -12,10 +12,14 @@ You will also need to have the .NET framework installed. Currently RH uses 3.5.
 The install agent (usually a person running rh) needs to be able to create databases on the database (which usually means SA).
 
 ##Run the Sample for Familiarization
-If you’ve downloaded the application, the best way to see the power of RoundhousE is to actually run the sample. It will also help you familiarize yourself with how RoundhousE works.  
+If you've downloaded the application, the best way to see the power of RoundhousE is to actually run the sample. It will also help you familiarize yourself with how RoundhousE works.  
 ###Sample Prerequisites
 The sample is run against SQL Server 2005/2008 (and it works with express as well), so you would need that installed. You can also attempt to run the sample against other database types.
 ###Running It
 1.  Go to code_drop/sample (if you have the source) or to sample if you downloaded the release. Go into the deployment folder.  
-![Pick one](images/SampleDeploy.png)  
-![Pick one](images/PickDeploy.png)  
+![sample folder has deployment](images/SampleDeploy.png "sample folder")  
+![Pick one](images/PickDeploy.png "Pick one")  
+
+1.  Run LOCAL.DBDeployment.bat.  
+![Information Stage](images/rh_start.png "RH information stage - displays rh version, what server/database it will deploy to, and where it is going to look for migration scripts")  
+1.  Press {Enter}. Notice all of the things it does. It just created our database, versioned it, then applied all of the database scripts (marking them as part of this version). Then it saved the output of what it ran to a folder.
