@@ -27,11 +27,27 @@ The sample is run against SQL Server 2005/2008 (and it works with express as wel
 ![RH Run Log Part 2](images/rh_finish.png "second half of the migration run log")  
 
 ###Roundhouse Change Drop Folder
-Notice how it ended telling us there was a folder where it put all of the changes it made. Let’s head there.  
+Notice how it ended telling us there was a folder where it put all of the changes it made. Let's head there.  
 Below is the output folder. The structure of the output folder is databasename\server\yyyyMMdd_HHmmss_ffff.  
  
 ![Roundhouse Output Folder](images/RunOutput.png "Notice the folder structure") 
 The convention here is the common application data folder on a machine followed by RoundhousE. Then we have a folder for the particular database followed by the instance. The actual folder we drop the changes into are YYYYMMDD_HHmmss_fractions. Hence the one in the picture was run on 06/07/2011 at 21:54:37 with so many fractions of a second.  
 In the folder we see two things:  
 ![Run Output Folder contains items it ran and the change log](images/RunOutput2.png "The run output folder contains items it ran and the migration change log")  
+The migration log (roundhouse.changes.log) and the actual sql files that it ran get dropped into the itemsRan folder.  
+![First Migration itemsRan folder items](images/RhOutputFolders.png "this is what's in the itemsRan folder on first migration")
+You can see that on a first time run, it's pretty much a mirror of what you have in your sql migrations folder.
   
+Let's take a look at that change log file more in depth.  
+
+###RoundhousE Migration Process
+RH goes through several stages when it runs. Let's take a look at the change log file and talk about each part of the migration process.  
+####Information Stage
+
+```
+Running RoundhousE v0.8.0.305 against (local) - TestRoundhousE.
+Looking in C:\code\roundhouse\code_drop\sample\deployment\..\db\SQLServer\TestRoundhousE for scripts to run.
+Please press enter when ready to kick...
+```
+
+The first thing you notice is that it tells you is the version and what server and what database it is going to run on. The database does not have to exist prior to run for SQL Server. It will create it automatically. Then it mentions where it is going to look for scripts. Next and slightly important, when it is in interactive mode (the default), it stops and gives you the opportunity to double check to be sure this is correct.  
