@@ -14,6 +14,7 @@ This is based wholly on the output that you can get if you type `rh /?`.
 This shows how to specify the command followed by a pipe (“|”), the option name and usage. Also notes the default setting. The configuration uses NDesk.Options so you can pass things in with -t --t  or /t
 
 * -?, --help, -h | Prints out the options.
+
 ### Main Stuff
 * -d, --db, --database, --databasename=VALUE | **REQUIRED: DatabaseName** - The database you want to create/migrate.
 *	-c, --cs, --connstring, --connectionstring=VALUE | **REQUIRED: ConnectionString** - As an alternative to ServerName and Database - You can provide an entire connection string instead.
@@ -36,19 +37,25 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 * --ra, --runAfterOtherAnyTimeScripts, --runAfterOtherAnyTimeScriptsfolder, --runAfterOtherAnyTimeScriptsfoldername=VALUE | **RunAfterOtherAnyTimeScriptsFolderName** - The name of the folder where you keep scripts that will be run after all of the other any time scripts complete. Will recurse through subfolders. Defaults to "runAfterOtherAnyTimeScripts".
 * -p, --permissions, --permissionsfolder, --permissionsfoldername=VALUE | **PermissionsFolderName** - The name of the folder where you keep your permissions scripts. Will recurse through subfolders. Defaults to "permissions".
 
-### RoundhousE Tables and Schema
+### RoundhousE Schema/Tables
 * --sc, --schema, --schemaname=VALUE | **SchemaName** - This is the schema where RH stores it's tables. Once you set this a certain way, do not change this. This is definitely running with scissors and very sharp. I am allowing you to have flexibility, but because this is a knife you can still get cut if you use it wrong. I'm just saying. You've been warned. Defaults to "RoundhousE".
 * --vt, --versiontable, --versiontablename=VALUE | **VersionTableName** - This is the table where RH stores versioning information. Once you set this, do not change this. This is definitely running with scissors and very sharp. Defaults to "Version".
 * --srt, --scriptsruntable, --scriptsruntablename=VALUE | **ScriptsRunTableName** - This is the table where RH stores information about scripts that have been run. Once you set this a certain way, do not change this. This is definitely running with scissors and very sharp. Defaults to "ScriptsRun".
 * --sret, --scriptsrunerrorstable, --scriptsrunerrorstablename=VALUE | **ScriptsRunErrorsTableName** - This is the table where RH stores information about scripts that have been run with errors. Once you set this a certain way, do not change this. This is definitelly running with scissors and very sharp. Defaults to "ScriptsRunErrors".
-* --env, --environment, --environmentname=VALUE | EnvironmentName - This allows RH to be environment aware and only run scripts that are in a particular environment based on the namingof the script. LOCAL.something.ENV.sql would only be run in the LOCAL environment. Defaults to "LOCAL".
-* --restore | Restore - This instructs RH to do a restore (with the restorefrompath parameter) of a database before running migration scripts. Defaults to false.
-* --rfp, --restorefrom, --restorefrompath=VALUE | RestoreFromPath - This tells the restore where to get to the backed up database. Defaults to null. Required if /restore has been set. NOTE: will try to use Litespeed for the restore if the last two characters of the name are LS (as in DudeLS.bak).
-* --rco, --restoreoptions, --restorecustomoptions=VALUE | RestoreCustomOptions - This provides the restoreany custom options as in MOVE='Somewhere or another'.
-* --rt, --restoretimeout=VALUE | RestoreTimeout - Allows you to specify a restore timeout in seconds. The default is 900 seconds.
+
+* --env, --environment, --environmentname=VALUE | **EnvironmentName** - This allows RH to be environment aware and only run scripts that are in a particular environment based on the namingof the script. LOCAL.something.ENV.sql would only be run in the LOCAL environment. Defaults to "LOCAL".
+
+### Restore Options
+* --restore | **Restore** - This instructs RH to do a restore (with the restorefrompath parameter) of a database before running migration scripts. Defaults to false.
+* --rfp, --restorefrom, --restorefrompath=VALUE | **RestoreFromPath** - This tells the restore where to get to the backed up database. Defaults to null. Required if /restore has been set. NOTE: will try to use Litespeed for the restore if the last two characters of the name are LS (as in DudeLS.bak).
+* --rco, --restoreoptions, --restorecustomoptions=VALUE | **RestoreCustomOptions** - This provides the restoreany custom options as in MOVE='Somewhere or another'.
+* --rt, --restoretimeout=VALUE | **RestoreTimeout** - Allows you to specify a restore timeout in seconds. The default is 900 seconds.
+
 * --cds, --createdatabasescript, --createdatabasecustomscript=VALUE | CreateDatabaseCustomScript - This instructs RH to use this script for creating a database instead of the default based on the SQLType.
-* --drop | Drop - This instructs RH to remove a database and not run migration scripts. Defaults to false.
-* --dc, --dnc, --donotcreatedatabase | DoNotCreateDatabase - This instructs RH to not create a database if it does not exists. Defaults to false.
+
+### Switches
+* --drop | **Drop** - This instructs RH to remove a database and not run migration scripts. Defaults to false.
+* --dc, --dnc, --donotcreatedatabase | **DoNotCreateDatabase** - This instructs RH to not create a database if it does not exists. Defaults to false.
 * -o, --output, --outputpath=VALUE | OutputPath - This is where everything related to the migration is stored. This includes any backups, all items that ran, permission dumps, logs, etc. Defaults to a special folder, common application data with roundhouse as subdirectory, i.e. "C:\ProgramData\RoundhousE".
 * -w, --warnononetimescriptchanges | WarnOnOneTimeScriptChanges - If you do not want RH to error when you change scripts that should not change, you must set this flag. One time scripts are DDL/DML (anything in the upFolder). Defaults to false.
 * --silent, --ni, --noninteractive | Silent - tells RH not to ask for any input when it runs. Defaults to false.
