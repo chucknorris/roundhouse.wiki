@@ -10,7 +10,9 @@ RoundhousE is a database migrations engine that uses plain old sql to migrate a 
 ##Getting Started
 [[Getting Started|GettingStarted]]  
 [[Configuration Options|ConfigurationOptions]]  
-
+[[Environment Aware|EnvironmentScripts]]  
+[[Everytime Scripts|EverytimeScripts]]
+  
 ##Databases Supported  
 RoundhousE integrates with the following database types:  
  
