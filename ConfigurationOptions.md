@@ -1,16 +1,15 @@
-h1. RoundhousE Configuration Options
+# RoundhousE Configuration Options
+## Barebone 
+At a minimum you just need to tell RoundhousE your database name. It will deploy to the local sql database server ("(local)") looking for sql script folders in the current directory (".\").  
 
-h2. Barebone 
-
-At a minimum you just need to tell RoundhousE your database name. It will deploy to the local sql database server ("(local)") looking for sql script folders in the current directory (".\").
 ```
 rh /d bob
 ```
-The command above would create a database named bob on the local sql server (default instance) using a trusted connection. You can also pass a connection string.
+The command above would create a database named bob on the local sql server (default instance) using a trusted connection. You can also pass a connection string.  
  
-h2. Full Configuration
+## Full Configuration
 
-This is based wholly on the output that you can get if you type <pre><code>rh /?</code></pre>
+This is based wholly on the output that you can get if you type `rh /?`.
 
 This shows how to specify the command followed by a pipe (“|”), the option name and usage. Also notes the default setting. The configuration uses NDesk.Options so you can pass things in with -t --t  or /t
 
