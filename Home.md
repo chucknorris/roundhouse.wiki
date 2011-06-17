@@ -4,17 +4,17 @@ RoundhousE is an automated database deployment (change management) system that a
 
 It seeks to solve both maintenance concerns and ease of deployment. We follow some of the same idioms as other database management systems (SQL scripts), but we are different in that we think about future maintenance concerns. We want to always apply certain scripts (anything stateless like functions, views, stored procedures, and permissions), so we don’t have to throw everything into our change scripts. This seeks to solves future source control concerns. How sweet is it when you can version the database according to your current source control version?
 
-##What is RoundhousE?
+## What is RoundhousE?
 RoundhousE is a database migrations engine that uses plain old sql to migrate a database.  
 
-##Getting Started
+## Using RoundhousE
 [[Getting Started|GettingStarted]]  
 [[Configuration Options|ConfigurationOptions]]  
 [[Environment Scripts|EnvironmentScripts]]  
 [[Everytime Scripts|EverytimeScripts]]  
 [[Token Replacement|TokenReplacement]]  
   
-##Databases Supported  
+## Databases Supported  
 RoundhousE integrates with the following database types:  
  
 * SQLServer 2000/2005/2008 including express editions  
