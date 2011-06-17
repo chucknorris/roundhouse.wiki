@@ -14,12 +14,15 @@ This is based wholly on the output that you can get if you type `rh /?`.
 This shows how to specify the command followed by a pipe (“|”), the option name and usage. Also notes the default setting. The configuration uses NDesk.Options so you can pass things in with -t --t  or /t
 
 * -?, --help, -h | Prints out the options.
+### Main Stuff
 * -d, --db, --database, --databasename=VALUE | **REQUIRED: DatabaseName** - The database you want to create/migrate.
 *	-c, --cs, --connstring, --connectionstring=VALUE | **REQUIRED: ConnectionString** - As an alternative to ServerName and Database - You can provide an entire connection string instead.
 * -f, --files, --sqlfilesdirectory=VALUE |  **SqlFilesDirectory** - The directory where your SQL scripts are. Defaults to ".".
 * -s, --server, --servername, --instance, --instancename=VALUE | **ServerName** - The server and instance you would like to run on. (local) and (local)\SQL2008 are both valid values. Defaults to "(local)".
 * --csa, --connstringadmin, --connectionstringadministration=VALUE | **ConnectionStringAdministration** - This is used for connecting to master when you may have a different uid and password than normal.
-* --dt, --dbt, --databasetype=VALUE | **DatabaseType** - Tells RH what type of database it is running on. This is a plugin model. This is the fully qualified name of a class that implements the interface roundhouse.sql.Database, roundhouse. If you have your own assembly, just set it next to rh.exe and set this value appropriately. Defaults to "roundhouse.databases.sqlserver.SqlServerDatabase, roundhouse.databases.sqlserver" which can also run against SQL Server 2005.
+* --dt, --dbt, --databasetype=VALUE | **DatabaseType** - Tells RH what type of database it is running on. This is a plugin model. This is the fully qualified name of a class that implements the interface roundhouse.sql.Database, roundhouse. If you have your own assembly, just set it next to rh.exe and set this value appropriately. Defaults to `sqlserver` which is a synonym for `roundhouse.databases.sqlserver.SqlServerDatabase, roundhouse.databases.sqlserver`.
+
+### Versioning
 * -r, --repo, --repositorypath=VALUE | **RepositoryPath** - The repository. A string that can be anything. Used to track versioning along with the version. Defaults to null.
 * --vf, --versionfile=VALUE | **VersionFile** - Either an XML file or a DLL that a version can be resolved from. Defaults to "_BuildInfo.xml".
 * --vx, --versionxpath=VALUE | **VersionXPath** - Works in conjunction with an XML version file. Defaults to "//buildInfo/version".
