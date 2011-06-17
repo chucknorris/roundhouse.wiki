@@ -6,8 +6,10 @@ At a minimum you just need to tell RoundhousE your database name. It will deploy
 ```
 rh /d bob
 ```
-The command above would create a database named bob on the local sql server (default instance) using a trusted connection. You can also pass a connection string 
+The command above would create a database named bob on the local sql server (default instance) using a trusted connection. You can also pass a connection string.
+ 
 h2. Full Configuration
+
 This is based wholly on the output that you can get if you type rh /?
 This shows how to specify the command followed by a pipe (“|”), the option name and usage. Also notes the default setting.
 •	-?, --help, -h | Prints out the options.
