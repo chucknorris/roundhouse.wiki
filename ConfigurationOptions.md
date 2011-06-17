@@ -18,7 +18,7 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 ### Main Stuff
 * -d, --db, --database, --databasename=VALUE | **REQUIRED: DatabaseName** - The database you want to create/migrate.
 *	-c, --cs, --connstring, --connectionstring=VALUE | **REQUIRED: ConnectionString** - As an alternative to ServerName and Database - You can provide an entire connection string instead.
-* -f, --files, --sqlfilesdirectory=VALUE |  **SqlFilesDirectory** - The directory where your SQL scripts are. Defaults to `.`.
+* -f, --files, --sqlfilesdirectory=VALUE |  **SqlFilesDirectory** - The directory where your SQL scripts are. Defaults to `.\`.
 * -s, --server, --servername, --instance, --instancename=VALUE | **ServerName** - The server and instance you would like to run on. (local) and (local)\SQL2008 are both valid values. Defaults to `(local)`.
 * --csa, --connstringadmin, --connectionstringadministration=VALUE | **ConnectionStringAdministration** - This is used for connecting to master when you may have a different uid and password than normal.
 * --dt, --dbt, --databasetype=VALUE | **DatabaseType** - Tells RH what type of database it is running on. This is a plugin model. This is the fully qualified name of a class that implements the interface roundhouse.sql.Database, roundhouse. If you have your own assembly, just set it next to rh.exe and set this value appropriately. Defaults to `sqlserver` which is a synonym for `roundhouse.databases.sqlserver.SqlServerDatabase, roundhouse.databases.sqlserver`.
