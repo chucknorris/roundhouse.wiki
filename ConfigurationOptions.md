@@ -56,11 +56,11 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 * --cds, --createdatabasescript, --createdatabasecustomscript=VALUE | CreateDatabaseCustomScript - This instructs RH to use this script for creating a database instead of the default based on the SQLType.
 
 ### Switches
-* --drop | **Drop** - This instructs RH to remove a database and not run migration scripts. Defaults to false.
-* --dc, --dnc, --donotcreatedatabase | **DoNotCreateDatabase** - This instructs RH to not create a database if it does not exists. Defaults to false.
-* -w, --warnononetimescriptchanges | **WarnOnOneTimeScriptChanges** - If you do not want RH to error when you change scripts that should not change, you must set this flag. One time scripts are DDL/DML (anything in the upFolder). Defaults to false.
-* --silent, --ni, --noninteractive | **Silent** - tells RH not to ask for any input when it runs. Defaults to false.
-* -t, --trx, --transaction, --wt, --withtransaction | **WithTransaction** - This instructs RH to run inside of a transaction. Defaults to false.
+* --drop | **Drop** - This instructs RH to remove a database and not run migration scripts. Defaults to `false`.
+* --dc, --dnc, --donotcreatedatabase | **DoNotCreateDatabase** - This instructs RH to not create a database if it does not exists. Defaults to `false`.
+* -w, --warnononetimescriptchanges | **WarnOnOneTimeScriptChanges** - If you do not want RH to error when you change scripts that should not change, you must set this flag. One time scripts are DDL/DML (anything in the upFolder). Defaults to `false`.
+* --silent, --ni, --noninteractive | **Silent** - tells RH not to ask for any input when it runs. Defaults to `false`.
+* -t, --trx, --transaction, --wt, --withtransaction | **WithTransaction** - This instructs RH to run inside of a transaction. Defaults to `false`.
 * --simple | **RecoveryModeSimple** - This instructs RH to set the database recovery mode to simple recovery. Only works with SqlServer. Defaults to `false`.
-* --debug | **Debug** - This instructs RH to write out all messages.
-* --runallanytimescripts, --forceanytimescripts | **RunAllAnyTimeScripts** - This instructs RH to run any time scripts every time it is run. Defaults to false
+* --debug | **Debug** - This instructs RH to write out all messages. Defaults to `false`.
+* --runallanytimescripts, --forceanytimescripts | **RunAllAnyTimeScripts** - This instructs RH to run any time scripts every time it is run. Defaults to `false`.
