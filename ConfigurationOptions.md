@@ -25,6 +25,9 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 * --env, --environment, --environmentname=VALUE | **EnvironmentName** - This allows RH to be environment aware and only run scripts that are in a particular environment based on the namingof the script. LOCAL.something.ENV.sql would only be run in the LOCAL environment. Defaults to `LOCAL`.
 * -o, --output, --outputpath=VALUE | **OutputPath** - This is where everything related to the migration is stored. This includes any backups, all items that ran, permission dumps, logs, etc. Defaults to a special folder, common application data with roundhouse as subdirectory, i.e. `C:\ProgramData\RoundhousE`.
 
+### Database Creation/Alter
+* --cds, --createdatabasescript, --createdatabasecustomscript=VALUE | **CreateDatabaseCustomScript** - This instructs RH to use this script for creating a database instead of the default based on the SQLType.
+
 ### Versioning
 * -r, --repo, --repositorypath=VALUE | **RepositoryPath** - The repository. A string that can be anything. Used to track versioning along with the version. Defaults to `null`.
 * --vf, --versionfile=VALUE | **VersionFile** - Either an XML file or a DLL that a version can be resolved from. Defaults to `_BuildInfo.xml`.
@@ -45,15 +48,11 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 * --srt, --scriptsruntable, --scriptsruntablename=VALUE | **ScriptsRunTableName** - This is the table where RH stores information about scripts that have been run. Once you set this a certain way, do not change this. This is definitely running with scissors and very sharp. Defaults to `ScriptsRun`.
 * --sret, --scriptsrunerrorstable, --scriptsrunerrorstablename=VALUE | **ScriptsRunErrorsTableName** - This is the table where RH stores information about scripts that have been run with errors. Once you set this a certain way, do not change this. This is definitelly running with scissors and very sharp. Defaults to `ScriptsRunErrors`.
 
-
-
 ### Restore Options
 * --restore | **Restore** - This instructs RH to do a restore (with the restorefrompath parameter) of a database before running migration scripts. Defaults to `false`.
 * --rfp, --restorefrom, --restorefrompath=VALUE | **RestoreFromPath** - This tells the restore where to get to the backed up database. Defaults to `null`. Required if /restore has been set. NOTE: will try to use Litespeed for the restore if the last two characters of the name are LS (as in DudeLS.bak).
-* --rco, --restoreoptions, --restorecustomoptions=VALUE | **RestoreCustomOptions** - This provides the restoreany custom options as in MOVE='Somewhere or another'.
+* --rco, --restoreoptions, --restorecustomoptions=VALUE | **RestoreCustomOptions** - This provides the restoreany custom options as in MOVE='Somewhere or another'.  
 * --rt, --restoretimeout=VALUE | **RestoreTimeout** - Allows you to specify a restore timeout in seconds. The default is `900` seconds.
-
-* --cds, --createdatabasescript, --createdatabasecustomscript=VALUE | CreateDatabaseCustomScript - This instructs RH to use this script for creating a database instead of the default based on the SQLType.
 
 ### Switches
 * --drop | **Drop** - This instructs RH to remove a database and not run migration scripts. Defaults to `false`.
