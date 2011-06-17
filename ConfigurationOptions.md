@@ -11,7 +11,7 @@ The command above would create a database named bob on the local sql server (def
 
 This is based wholly on the output that you can get if you type `rh /?`.
 
-This shows how to specify the command followed by a pipe (“|”), the option name and usage. Also notes the default setting. The configuration uses NDesk.Options so you can pass things in with -t --t  or /t
+This shows how to specify the command followed by a pipe (“|”), the option name and usage. Also notes the default setting. The configuration uses NDesk.Options so you can pass things in with `-t` `--t`  or `/t`.  
 
 * -?, --help, -h | Prints out the options.
 
