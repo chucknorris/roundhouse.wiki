@@ -14,7 +14,7 @@ If you have Ruby 1.8.6+ (and Gems 1.3.7+) installed, you can get the current rel
 With NuGet you can get the current release of RoundhousE to your application quickly!  
   
 1. In Visual Studio Package Manager Console type `install-package roundhouse`  
-2. There is also `roundhouse.lib`, `roundhouse.msbuild`, and `roundhouse.refreshdatabase`  
+2. There is also `roundhouse.lib`, `roundhouse.msbuild`, and `roundhouse.refreshdatabase.fnh`  
   
 ## Chocolatey  
 Chocolatey like apt-get, but for Windows! This is an alternative method to get the current release of RoundhousE to your machine quickly!  
