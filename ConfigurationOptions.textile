@@ -1,4 +1,4 @@
-h1. RoundhousE Configuration
+h1. RoundhousE Configuration 
 h2. Barebone
 At a minimum you just need to tell RoundhousE your database name. It will deploy to the local sql database server looking for sql script folders in the current directory.
 rh /d bob
