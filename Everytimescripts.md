@@ -9,4 +9,4 @@ This is handy when you are using a script to drop and insert data or you need ce
 * The permissions folder - these scripts are already everytime scripts.  
 
 ## Related
-* There is a switch `` that will run all anytime scripts everytime, regardless of changes.  
+* There is a switch [[RunAllAnyTimeScripts|ConfigurationOptions]] that will run all anytime scripts everytime, regardless of changes.  
