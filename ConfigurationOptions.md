@@ -1,6 +1,9 @@
 # RoundhousE Configuration Options
+## Introduction
+RoundhousE is extremely configurable. The point is not to constrain someone's use of RH. The defaults are its conventions. It does have quite a few conventions and tries to be a smart little tool.  
+
 ## Barebone 
-At a minimum you just need to tell RoundhousE your database name. It will deploy to the local sql database server ("(local)") looking for sql script folders in the current directory (".\").  
+At a minimum you just need to tell RoundhousE your database name. It will deploy to the local sql database server `(local)` looking for sql script folders in the current directory `.\`.  
 
 ```
 rh /d bob
