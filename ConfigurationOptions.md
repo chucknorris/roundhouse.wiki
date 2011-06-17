@@ -23,6 +23,7 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 * --csa, --connstringadmin, --connectionstringadministration=VALUE | **ConnectionStringAdministration** - This is used for connecting to master when you may have a different uid and password than normal.
 * --dt, --dbt, --databasetype=VALUE | **DatabaseType** - Tells RH what type of database it is running on. This is a plugin model. This is the fully qualified name of a class that implements the interface roundhouse.sql.Database, roundhouse. If you have your own assembly, just set it next to rh.exe and set this value appropriately. Defaults to `sqlserver` which is a synonym for `roundhouse.databases.sqlserver.SqlServerDatabase, roundhouse.databases.sqlserver`.
 * --env, --environment, --environmentname=VALUE | **EnvironmentName** - This allows RH to be environment aware and only run scripts that are in a particular environment based on the namingof the script. LOCAL.something.ENV.sql would only be run in the LOCAL environment. Defaults to `LOCAL`.
+* -o, --output, --outputpath=VALUE | **OutputPath** - This is where everything related to the migration is stored. This includes any backups, all items that ran, permission dumps, logs, etc. Defaults to a special folder, common application data with roundhouse as subdirectory, i.e. `C:\ProgramData\RoundhousE`.
 
 ### Versioning
 * -r, --repo, --repositorypath=VALUE | **RepositoryPath** - The repository. A string that can be anything. Used to track versioning along with the version. Defaults to `null`.
@@ -57,10 +58,9 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 ### Switches
 * --drop | **Drop** - This instructs RH to remove a database and not run migration scripts. Defaults to false.
 * --dc, --dnc, --donotcreatedatabase | **DoNotCreateDatabase** - This instructs RH to not create a database if it does not exists. Defaults to false.
-* -o, --output, --outputpath=VALUE | OutputPath - This is where everything related to the migration is stored. This includes any backups, all items that ran, permission dumps, logs, etc. Defaults to a special folder, common application data with roundhouse as subdirectory, i.e. "C:\ProgramData\RoundhousE".
-* -w, --warnononetimescriptchanges | WarnOnOneTimeScriptChanges - If you do not want RH to error when you change scripts that should not change, you must set this flag. One time scripts are DDL/DML (anything in the upFolder). Defaults to false.
-* --silent, --ni, --noninteractive | Silent - tells RH not to ask for any input when it runs. Defaults to false.
-* -t, --trx, --transaction, --wt, --withtransaction | WithTransaction - This instructs RH to run inside of a transaction. Defaults to false.
-* --simple | **RecoveryModeSimple** - This instructs RH to set the database recovery mode to simple recovery. Defaults to false.
+* -w, --warnononetimescriptchanges | **WarnOnOneTimeScriptChanges** - If you do not want RH to error when you change scripts that should not change, you must set this flag. One time scripts are DDL/DML (anything in the upFolder). Defaults to false.
+* --silent, --ni, --noninteractive | **Silent** - tells RH not to ask for any input when it runs. Defaults to false.
+* -t, --trx, --transaction, --wt, --withtransaction | **WithTransaction** - This instructs RH to run inside of a transaction. Defaults to false.
+* --simple | **RecoveryModeSimple** - This instructs RH to set the database recovery mode to simple recovery. Only works with SqlServer. Defaults to `false`.
 * --debug | **Debug** - This instructs RH to write out all messages.
 * --runallanytimescripts, --forceanytimescripts | **RunAllAnyTimeScripts** - This instructs RH to run any time scripts every time it is run. Defaults to false
