@@ -25,5 +25,4 @@ private static string _pathToRestore = @"\\__REPLACE__.bak";
 private static string _mappingsAssemblyPath = @".\__REPLACE__.dll";
 private static string _conventionsAssemblyPath = @".\__REPLACE__.dll";
 ```
-
-1.   
+1. Then right click on the project and select Debug -> Start.
