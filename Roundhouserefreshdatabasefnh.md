@@ -1,5 +1,8 @@
 # RoundhousE + NHibernate == Rebuild Your Database without leaving Visual Studio!   
 
+## Introduction
+If you use NHibernate or Fluent NHibernate to define your domain model, you can use it to generate your sql scripts as well.
+
 ## Set up
   
 1. Create a console application  
@@ -30,3 +33,7 @@ private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you 
 1. Right click on the project and select Debug -> Start new instance.  
 1. Watch it run. If any errors occur, you will be able to see them in the console or in the database it was working with under the ScriptsRunErrors table.  
 1. If the errors occur with the schema generation, hopefully that hangs in the console long enough for you to decipher what is wrong.  
+
+## Notes
+1. If there are certain things you don't want SchemaExport/SchemaUpdate to generate, in the mapping class you can add this line in the constructor: `SchemaAction.None();`
+1. If you are using NHibernate Mappings, you add this to the HBM file: `<class name="yourClassName" schema-action="none">`
