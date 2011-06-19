@@ -18,10 +18,10 @@ private static string _databaseName = "__REPLACE__"; //name of your database - i
 private static string _pathToSqlScripts = @"..\..\..\__REPLACE__"; //This is the path to your scripts folder where Up/Views/Functions/Sprocs are the next folder below
 private static string _repositoryPath = "__REPLACE__"; //The path to your source control repository. Used only for information sake.
 //restore 
-private static bool _restoreDuringMaintenance = true;
-private static string _pathToRestore = @"\\__REPLACE__.bak";
+private static bool _restoreDuringMaintenance = true; //you want to restore if you have a production backup that is small enough. Otherwise you get into a bit more advanced scenario that this package doesn't cover well
+private static string _pathToRestore = @"\\__REPLACE__.bak"; //this is the path to the restore file, likely on the network so everyone can get to it
 //Note: Add a reference to the project that has the Mappings/Conventions
-private static string _mappingsAssemblyPath = @".\__REPLACE__.dll";
-private static string _conventionsAssemblyPath = @".\__REPLACE__.dll";
+private static string _mappingsAssemblyPath = @".\__REPLACE__.dll"; //After adding a reference, the file will be in the build directory, so you can just add the name of the dll here.
+private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you don't have a conventions assembly, just use the same DLL you just used for mappings.
 ```
 1. Then right click on the project and select Debug -> Start.
