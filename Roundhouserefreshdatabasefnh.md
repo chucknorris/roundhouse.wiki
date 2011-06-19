@@ -8,7 +8,7 @@
 1. Set the start up program to `RefreshDatabase.Main()`.  
 1. Add a project reference to your application's DLL that has the Fluent Mappings (and/or HBMs)  
 1. OPTIONAL: Add a project reference to your application's DLL that has the conventions (could be the same as the step above).    
-1. Set up the following code:  
+1. Set up the following code (already at the top of RefreshDatabase.cs):  
 ```c#
 private static bool _isThisInitialDevelopment = true; //are you in greenfield or have you been to production?
 private static string _nameOfInitialScript = "0001_CreateTables_NH.sql"; //name of the script that will be created by nhibernate SchemaExport
@@ -26,6 +26,7 @@ private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you 
 ```
   
 ## Running it
-1. Right click on the project and select Debug -> Start new instance.
+1. Whenever you have made mappings/conventions changes to your project, or have updated database sql files, you can just run the project you created for instant local feedback.  
+1. Right click on the project and select Debug -> Start new instance.  
 1. Watch it run. If any errors occur, you will be able to see them in the console or in the database it was working with under the ScriptsRunErrors table.  
-1. If the errors occur with the schema generation, hopefully that hangs in the console long enough for you to decipher what is wrong.
+1. If the errors occur with the schema generation, hopefully that hangs in the console long enough for you to decipher what is wrong.  
