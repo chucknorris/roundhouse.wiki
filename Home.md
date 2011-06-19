@@ -16,6 +16,7 @@ RoundhousE is a database migrations engine that uses plain old sql to migrate a 
 
 ## Running RoundhousE
 [[RoundhousE Modes|RoundhousEModes]]  
+[[RoundhousE/Fluent NHibernate Speeds Up Your Development|RoundhousERefreshDatabaseFNH]]
   
 ## Get RoundhousE
 [[Ways to get RoundhousE|GetRoundhousE]]
