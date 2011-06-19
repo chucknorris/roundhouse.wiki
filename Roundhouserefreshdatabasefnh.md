@@ -26,7 +26,7 @@ private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you 
 ```
   
 ## Running it
-1. Whenever you have made mappings/conventions changes to your project, or have updated database sql files, you can just run the project you created for instant local feedback.  
+1. Whenever you have made mappings/conventions changes to your project or have updated database sql files, you can just run the project you created for instant local feedback.  
 1. Right click on the project and select Debug -> Start new instance.  
 1. Watch it run. If any errors occur, you will be able to see them in the console or in the database it was working with under the ScriptsRunErrors table.  
 1. If the errors occur with the schema generation, hopefully that hangs in the console long enough for you to decipher what is wrong.  
