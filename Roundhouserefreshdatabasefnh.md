@@ -24,4 +24,8 @@ private static string _pathToRestore = @"\\__REPLACE__.bak"; //this is the path 
 private static string _mappingsAssemblyPath = @".\__REPLACE__.dll"; //After adding a reference, the file will be in the build directory, so you can just add the name of the dll here.
 private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you don't have a conventions assembly, just use the same DLL you just used for mappings.
 ```
-1. Then right click on the project and select Debug -> Start.
+  
+## Running it
+1. Right click on the project and select Debug -> Start new instance.
+1. Watch it run. If any errors occur, you will be able to see them in the console or in the database it was working with under the ScriptsRunErrors table.  
+1. If the errors occur with the schema generation, hopefully that hangs in the console long enough for you to decipher what is wrong.
