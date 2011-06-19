@@ -13,6 +13,9 @@ RoundhousE is a database migrations engine that uses plain old sql to migrate a 
 [[Environment Scripts|EnvironmentScripts]]  
 [[Everytime Scripts|EverytimeScripts]]  
 [[Token Replacement|TokenReplacement]]  
+
+## Running RoundhousE
+[[RoundhousE Modes|RoundhousEModes]]  
   
 ## Get RoundhousE
 [[Ways to get RoundhousE|GetRoundhousE]]
