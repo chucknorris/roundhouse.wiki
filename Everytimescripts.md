@@ -6,7 +6,7 @@ This is handy when you are using a script to drop and insert data or you need ce
 
 ## Where not to use
 * The `up` folder - This folder is meant for scripts that run only once.  
-* The permissions folder - these scripts are already everytime scripts.  
+* The `permissions` folder - these scripts are already everytime scripts.  
 
 ## Related
 * There is a switch [[RunAllAnyTimeScripts|ConfigurationOptions]] that will run all anytime scripts everytime, regardless of changes.  
