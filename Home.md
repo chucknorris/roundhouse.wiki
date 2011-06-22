@@ -13,8 +13,9 @@ RoundhousE is a database migrations engine that uses plain old sql to migrate a 
 [[OneTime Scripts|OneTimeScripts]] - Your Up folder scripts   
 [[AnyTime Scripts|AnyTimeScripts]] - The other folder scripts  
 [[Everytime Scripts|EverytimeScripts]] - The permissions folder & specifically named scripts  
-[[Environment Scripts|EnvironmentScripts]] - Specifically named scripts  
 
+## A Little More Advanced RH Usage
+[[Environment Scripts|EnvironmentScripts]] - Specifically named scripts  
 [[Token Replacement|TokenReplacement]]  
 
 ## Running RoundhousE
