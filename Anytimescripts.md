@@ -10,17 +10,17 @@ There are two methods to structure your scripts.
 
 1. Drop/Create - this methodology will destroy permissions, but is easier to implement. If you are using this method, be aware that you will be dropping any item level permissions and will need to reapply them after you run. What does it look like with SQL Server?
 ```sql
-IF EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(N'ss.usp_GetAllThis')) drop procedure ss.usp_GetAllThis
+IF EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(N'ss.usp_GetAllThis')) DROP PROCEDURE ss.usp_GetAllThis
 GO
-Print 'Creating ' + @Type + ' ' + @Schema + '.' + @Name
+PRINT 'Creating ' + @Type + ' ' + @Schema + '.' + @Name
 
 CREATE PROCEDURE [ss].[usp_GetAllThis] 
 /* your procedure guts here */
 ```
-1. Create If Not Exists / Alter - this method is better for making non-permission destructive changes. What does that look like? 
+1. Create If Not Exists / Alter - this method is better for making non-permission destructive changes. What does that look like with SQL Server? 
 ```sql
 /* This is the create if not exists part */
-DECLARE @Schema varchar(20), @Name VarChar(100), @Type VarChar(20)
+DECLARE @Schema VarChar(20), @Name VarChar(100), @Type VarChar(20)
 SET @Schema = 'ss' 
 SET @Name = 'usp_GetAllThis'
 SET @Type = 'PROCEDURE'
