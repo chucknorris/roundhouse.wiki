@@ -6,4 +6,4 @@ Any value that is in the configuration can be tokenized in the scripts.
 This is not case sensitive.
 
 ## Notes
-This kind of value in your scripts locks those scripts into RoundhousE. I would use something like this VERY sparingly.
+Using token replacment in your scripts locks those scripts into RoundhousE. I would use something like this VERY sparingly.
