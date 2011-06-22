@@ -1,0 +1,7 @@
+# One Time Scripts
+
+## Up/Down Folder
+Scripts that are found in the up (or down when that is implemented) are one time scripts. That means they are only ever run once.
+
+## Related Errors
+If there is a change to a one time script and the migrator is run, RH will determine you have changed that file and will shut down immediately with errors.  That being said, there is a configuration setting to allow you to still run with warnings. Although not recommended, RH tries not to be a tool that constrains users.
