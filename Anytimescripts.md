@@ -25,7 +25,7 @@ SET @Schema = 'ss'
 SET @Name = 'usp_GetAllThis'
 SET @Type = 'PROCEDURE'
 
-IF NOT EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(@schema +'.' +  @Name))
+IF NOT EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(@schema + '.' +  @Name))
 BEGIN
   DECLARE @SQL varchar(1000)
   SET @SQL = 'CREATE ' + @Type + ' ' + @Schema + '.' + @Name + ' AS SELECT * FROM sys.objects'
