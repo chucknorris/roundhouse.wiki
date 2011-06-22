@@ -5,7 +5,7 @@ Scripts that are found in the up (or down when that is implemented) are one time
 
 ## What goes in the Up Folder?
 
-1. DDL (schema changes)  
+1. DDL (schema changes - database structure)  
 1. DML (inserts/updates/deletes)  
 
 ## Related Errors
