@@ -31,7 +31,7 @@ GO
 /* Then all you do is set up alter like below */
 
 ALTER PROCEDURE [ss].[usp_GetAllThis] 
-...
+/* your procedure guts here */
 ```
 
 
