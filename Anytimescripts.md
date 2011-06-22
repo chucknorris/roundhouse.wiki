@@ -15,7 +15,7 @@ GO
 
 CREATE PROCEDURE [ss].[usp_GetAllThis] 
 /* your procedure guts here */
-```  
+```
 1. Create If Not Exists / Alter - this method is better for making non-permission destructive changes. What does that look like? 
 ```sql
 /* This is the create if not exists part */
