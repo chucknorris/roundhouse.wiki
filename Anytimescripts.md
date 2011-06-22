@@ -19,10 +19,7 @@ SET @Schema = 'ss'
 SET @Name = 'usp_GetAllThis'
 SET @Type = 'PROCEDURE'
 
-IF NOT EXISTS(SELECT * FROM sys.objects obj
-				INNER JOIN sys.schemas sch on obj.schema_id = sch.schema_id
-				WHERE obj.name = @Name
-				AND sch.name = @Schema)
+IF NOT EXISTS(SELECT * FROM sys.objects obj INNER JOIN sys.schemas sch on obj.schema_id = sch.schema_id WHERE obj.name = @Name AND sch.name = @Schema)
   BEGIN
 	DECLARE @SQL varchar(1000)
 	SET @SQL = 'CREATE ' + @Type + ' ' + @Schema + '.' + @Name + ' AS SELECT * FROM sys.objects'
