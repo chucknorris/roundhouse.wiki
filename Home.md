@@ -2,7 +2,9 @@
 ### "Professional Database Versioning and Change Management"  
 RoundhousE is an automated database deployment (change management) system that allows you to use your current idioms and gain much more.
 
-It seeks to solve both maintenance concerns and ease of deployment. We follow some of the same idioms as other database management systems (SQL scripts), but we are different in that we think about future maintenance concerns. We want to always apply certain scripts (anything stateless like functions, views, stored procedures, and permissions), so we don’t have to throw everything into our change scripts. This seeks to solves future source control concerns. How sweet is it when you can version the database according to your current source control version?
+It seeks to solve both maintenance concerns and ease of deployment. We follow some of the same idioms as other database management systems (SQL scripts), but we are different in that we think about future maintenance concerns. We want to always apply certain scripts (anything stateless like functions, views, stored procedures, and permissions), so we don’t have to throw everything into our change scripts. This seeks to solves future source control concerns.  
+
+We also subscribe to the idea of versioning your database how you want. Version it using the same version as your code base by pointing RH to one of your DLLs. Version it however you want by passing it an xml file and telling it the xpath to the version. Version it based on source control revisions. How sweet is it when you can version the database according to your current source control version?  
 
 ## What is RoundhousE?
 RoundhousE is a database migrations engine that uses plain old sql to migrate a database.  
