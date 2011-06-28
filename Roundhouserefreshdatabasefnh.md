@@ -14,8 +14,7 @@ If you use NHibernate or Fluent NHibernate to define your domain model, you can 
 1. Set up the following code (already at the top of RefreshDatabase.cs):  
 ```c#
 private static bool _isThisInitialDevelopment = true; //are you in greenfield or have you been to production?
-private static string _nameOfInitialScript = "0001_CreateTables_NH.sql"; //name of the script that will be created by nhibernate SchemaExport
-private static string _nameOfUpdateScript = "0002_AlterTables_NH.sql"; //name of the script that will be created by NH Schema Update. This one will change names the most over the lifetime of the project.
+private static string _nameOfScript = "0001_CreateTables_NH.sql"; //"0002_AlterTables_NH.sql" //name of the script that will be created by nhibernate SchemaExport/SchemaUpdate - this will change the most over time as you move into maintenance
 //roundhouse information
 private static string _databaseName = "__REPLACE__"; //name of your database - installs to local default instance
 private static string _pathToSqlScripts = @"..\..\..\__REPLACE__"; //This is the path to your scripts folder where Up/Views/Functions/Sprocs are the next folder below. This is a relative path from bin\Debug. The three sets of parent folders already here should get it out of your project folder so you can traverse into the database project folder.
