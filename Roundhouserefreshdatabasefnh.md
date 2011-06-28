@@ -5,7 +5,7 @@ If you use NHibernate or Fluent NHibernate to define your domain model, you can 
 
 ## Set up
   
-1. Create a console application (C# project). 
+1. Create a console application (C# project). Make sure it is not set to Client Profile. It will not build.
 1. Make it x86.  
 1. Use NuGet to install `roundhouse.refreshdatabase.fnh`.  
 1. Set the start up program to `RefreshDatabase.Main()`.  
