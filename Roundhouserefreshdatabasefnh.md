@@ -16,7 +16,7 @@ If you use NHibernate or Fluent NHibernate to define your domain model, you can 
 private static bool _isThisInitialDevelopment = true; //are you in greenfield or have you been to production?
 private static string _nameOfScript = "0001_CreateTables_NH.sql"; //"0002_AlterTables_NH.sql" //name of the script that will be created by nhibernate SchemaExport/SchemaUpdate - this will change the most over time as you move into maintenance
 //roundhouse information
-private static string _databaseName = "__REPLACE__"; //name of your database - installs to local default instance
+private static string _databaseName = "__REPLACE__"; //name of your database on your local default instance
 private static string _pathToSqlScripts = @"..\..\..\__REPLACE__"; //This is the path to your scripts folder where Up/Views/Functions/Sprocs are the next folder below. This is a relative path from bin\Debug. The three sets of parent folders already here should get it out of your project folder so you can traverse into the database project folder.
 private static string _repositoryPath = "__REPLACE__"; //The path to your source control repository. Used only for information sake.
 //restore 
