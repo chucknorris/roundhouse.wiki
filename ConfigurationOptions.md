@@ -37,11 +37,13 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 * --vx, --versionxpath=VALUE | **VersionXPath** - Works in conjunction with an XML version file. Defaults to `//buildInfo/version`.
 
 ### Folder locations
+* --ad, --alterdatabase, --alterdatabasefolder, --alterdatabasefoldername=DatabaseName | **AlterDatabaseFolderName** - The name of the folder where you keep your alter database scripts. Read up on token replacement. You will want to use `{{DatabaseName}}` here instead of specifying a database name. Will recurse through subfolders. Defaults to `alterDatabase`.
 * -u, --up, --upfolder, --upfoldername=VALUE | **UpFolderName** - The name of the folder where you keep your update scripts. Will recurse through subfolders. Defaults to `up`.
 * --rf, --runfirst, --runfirstfolder, --runfirstafterupdatefolder, --runfirstafterupdatefoldername=VALUE | **RunFirstAfterUpdateFolderName** - The name of the folder where you keep any functions, views, or sprocs that are order dependent. If you have a function that depends on a view, you definitely need the view in this folder. Will recurse through subfolders. Defaults to `runFirstAfterUp`.
 * --fu, --functions, --functionsfolder, --functionsfoldername=VALUE | **FunctionsFolderName** - The name of the folder where you keep your functions. Will recurse through subfolders. Defaults to `functions`.
 * --vw, --views, --viewsfolder, --viewsfoldername=VALUE | **ViewsFolderName** - The name of the folder where you keep your views. Will recurse through subfolders. Defaults to `views`.
 * --sp, --sprocs, --sprocsfolder, --sprocsfoldername=VALUE | **SprocsFolderName** - The name of the folder where you keep your stored procedures. Will recurse through subfolders. Defaults to `sprocs`.
+* --ix, --indexes, --indexesfolder, --indexesfoldername=VALUE | **IndexesFolderName** - The name of the folder where you keep your indexes. Will recurse through subfolders. Defaults to `indexes`.
 * --ra, --runAfterOtherAnyTimeScripts, --runAfterOtherAnyTimeScriptsfolder, --runAfterOtherAnyTimeScriptsfoldername=VALUE | **RunAfterOtherAnyTimeScriptsFolderName** - The name of the folder where you keep scripts that will be run after all of the other any time scripts complete. Will recurse through subfolders. Defaults to `runAfterOtherAnyTimeScripts`.
 * -p, --permissions, --permissionsfolder, --permissionsfoldername=VALUE | **PermissionsFolderName** - The name of the folder where you keep your permissions scripts. Will recurse through subfolders. Defaults to `permissions`.
 
