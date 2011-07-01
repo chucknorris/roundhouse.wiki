@@ -1,6 +1,6 @@
 # Anytime Scripts
 
-## Functions/Views/Sprocs/Indexes/etc
+## AlterDatabase/Functions/Views/Sprocs/Indexes/etc
 Anytime scripts are scripts that are run anytime they have changes. That means RH automatically detects new files and changs in files and runs when it finds changes.  
 
 
