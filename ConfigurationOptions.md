@@ -58,7 +58,7 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 ### Restore Options
 * --restore | **Restore** - This instructs RH to do a restore (with the restorefrompath parameter) of a database before running migration scripts. Defaults to `false`.
 * --rfp, --restorefrom, --restorefrompath=VALUE | **RestoreFromPath** - This tells the restore where to get to the backed up database. Defaults to `null`. Required if /restore has been set. NOTE: will try to use Litespeed for the restore if the last two characters of the name are LS (as in DudeLS.bak).
-* --rco, --restoreoptions, --restorecustomoptions=VALUE | **RestoreCustomOptions** - This provides the restoreany custom options as in MOVE='Somewhere or another'.  
+* --rco, --restoreoptions, --restorecustomoptions=VALUE | **RestoreCustomOptions** - This provides the restoreany custom options as in MOVE='Somewhere or another'. Take a look at [[Token Replacement|TokenReplacement]] to help out with naming.  
 * --rt, --restoretimeout=VALUE | **RestoreTimeout** - Allows you to specify a restore timeout in seconds. The default is `900` seconds.
 
 ### Switches
