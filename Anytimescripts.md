@@ -18,8 +18,8 @@ CREATE PROCEDURE [ss].[usp_GetAllThis]
 /* your procedure guts here */
 ```
 1. Create If Not Exists / Alter - this method is better for making non-permission destructive changes. What does that look like with SQL Server? 
-```sql
-/* This is the create if not exists part */
+```sql  
+/* This is the create if not exists part */  
 DECLARE @Name VarChar(100),@Type VarChar(20), @Schema VarChar(20)
 SELECT @Name = 'usp_GetAllThis',@Type = 'PROCEDURE',SET @Schema = 'ss'
 
