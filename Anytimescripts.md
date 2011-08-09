@@ -20,10 +20,8 @@ CREATE PROCEDURE [ss].[usp_GetAllThis]
 1. Create If Not Exists / Alter - this method is better for making non-permission destructive changes. What does that look like with SQL Server? 
 ```sql
 /* This is the create if not exists part */
-DECLARE @Schema VarChar(20), @Name VarChar(100), @Type VarChar(20)
-SET @Schema = 'ss' 
-SET @Name = 'usp_GetAllThis'
-SET @Type = 'PROCEDURE'
+DECLARE @Name VarChar(100),@Type VarChar(20), @Schema VarChar(20)
+SELECT @Name = 'usp_GetAllThis',@Type = 'PROCEDURE',SET @Schema = 'ss'
 
 IF NOT EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(@schema + '.' +  @Name))
 BEGIN
