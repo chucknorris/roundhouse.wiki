@@ -8,7 +8,8 @@ Anytime scripts are scripts that are run anytime they have changes. That means R
 
 There are two methods to structure your scripts.  
 
-1. Drop/Create - this methodology will destroy permissions, but is easier to implement. If you are using this method, be aware that you will be dropping any item level permissions and will need to reapply them after you run. What does it look like with SQL Server?
+1. Drop/Create - this methodology will destroy permissions, but is easier to implement. If you are using this method, be aware that you will be dropping any item level permissions and will need to reapply them after you run. What does it look like with SQL Server?  
+
 ```sql
 IF EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(N'ss.usp_GetAllThis')) DROP PROCEDURE ss.usp_GetAllThis
 GO
