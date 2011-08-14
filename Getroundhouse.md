@@ -1,4 +1,7 @@
 # Get RoundhousE
+  
+Please note that the downloadable version is considered official release and as such is behind gems and chocolatey (and nuget).  
+  
 ## Downloads
  You can download RoundhousE from [http://code.google.com/p/roundhouse/downloads/list](http://code.google.com/p/roundhouse/downloads/list)  
 
