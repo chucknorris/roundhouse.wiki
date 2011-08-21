@@ -12,6 +12,7 @@ RoundhousE is a database migrations engine that uses plain old sql to migrate a 
 ## Using RoundhousE
 [[Getting Started|GettingStarted]]  
 [[Configuration Options|ConfigurationOptions]]   
+[[Versioning Your Database|Versioning]]  
 [[What File Encoding Should My Scripts Be?|ScriptsFileEncoding]]  
   
 ## Scripts
