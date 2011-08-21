@@ -82,8 +82,8 @@ Versioning
  Migrating TestRoundhousE from version 0 to 0.8.0.305.
  Versioning TestRoundhousE database with version 0.8.0.305 based on http://roundhouse.googlecode.com/svn.
 ```
-See [[Versioning]]
-
+See [[Versioning]]  
+  
 ####Migrations Stage
 Migrating your database from one state to another is the most important stage in RH. It follows a particular order.  
 ```
