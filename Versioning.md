@@ -6,11 +6,11 @@ Versioning is very important and done exactly how you want to do versioning. RH 
 It is recommended you use a versioning technique that applies globally to all instances of your databases.  
   
 ###Sequence Number Based - Non-Global  
-![Sequence Only](images/RhVersioningSequenceOnly.png "Sequence Only")  
-  
 If you give RoundhousE nothing for versioning, it will version by a number. It holds no representation of a true version and is not global, but it's a start.  
 The method it uses here is the method that you see in other migration tools where a number increases by one every time you migrate. The method RH uses is the same method it does for the others, you just look at id instead of version.  
   
+![Sequence Only](images/RhVersioningSequenceOnly.png "Sequence Only")  
+    
 In the image above you notice how version is always zero. The id increments up though. When using sequence-based versioning, you look only at the ID.  
   
 ###XML Based - Global
