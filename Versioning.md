@@ -7,6 +7,7 @@ It is recommended you use a versioning technique that applies globally to all in
 
 ###Defaults
 When you supply nothing:  
+
 * VersionFile="_BuildInfo.xml"  
 * VerionXPath="//buildInfo/version"  
   
