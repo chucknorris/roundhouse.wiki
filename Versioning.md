@@ -18,7 +18,7 @@ SET DIR=%~d0%~p0%
 "%DIR%rh.exe" /d=bob
 ```
    
-If you give RoundhousE nothing for versioning, it will version by a number. It holds no representation of a true version and is not global, but it's a start.  
+If you give RoundhousE nothing for versioning (and it doesn't find the default file), it will version by a number. It holds no representation of a true version and is not global, but it's a start.  
 The method it uses here is the method that you see in other migration tools where a number increases by one every time you migrate. The method RH uses is the same method it does for the others, you just look at id instead of version.  
   
 ![Sequence Only](images/RhVersioningSequenceOnly.png "Sequence Only")  
