@@ -86,7 +86,8 @@ See [[Versioning]]
   
 ####Migrations Stage
 Migrating your database from one state to another is the most important stage in RH. It follows a particular order.  
-```
+  
+```  
 ==================================================
 Migration Scripts
 ==================================================
