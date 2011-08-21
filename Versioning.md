@@ -4,12 +4,16 @@
 Versioning is very important and done exactly how you want to do versioning. RH has a convention that you provide it the version number through an XML file (and an xpath to the version) or a DLL file (uses the file version). The other thing it wants to know is the repository path (if provided). It is preferred that you version based on the same way you version your code. In this sample, versioning is done with source control revisions as the last number in the version. Notice that RH is looking at an XML file and XPath for versioning. As mentioned it can also use a DLL. It is intelligent enough to know the difference based on the file name from the configuration.  
   
 It is recommended you use a versioning technique that applies globally to all instances of your databases.  
+
+###Defaults
+VersionFile="_BuildInfo.xml"  
+VerionXPath="//buildInfo/version"  
   
 ###Sequence Number Based - Non-Global 
   
 ```
 SET DIR=%~d0%~p0%
-"%DIR%rh.exe" /d=bob /vf="_BuildInfo.xml" /vx="//buildInfo/version" /r="http://roundhouse.googlecode.com/svn"
+"%DIR%rh.exe" /d=bob
 ```
    
 If you give RoundhousE nothing for versioning, it will version by a number. It holds no representation of a true version and is not global, but it's a start.  
