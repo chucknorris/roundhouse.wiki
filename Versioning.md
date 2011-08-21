@@ -6,8 +6,9 @@ Versioning is very important and done exactly how you want to do versioning. RH 
 It is recommended you use a versioning technique that applies globally to all instances of your databases.  
 
 ###Defaults
-VersionFile="_BuildInfo.xml"  
-VerionXPath="//buildInfo/version"  
+When you supply nothing:  
+* VersionFile="_BuildInfo.xml"  
+* VerionXPath="//buildInfo/version"  
   
 ###Sequence Number Based - Non-Global 
   
