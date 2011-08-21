@@ -45,6 +45,12 @@ Versioning
 ```
 
 ###DLL Based - Global
+  
+```
+SET DIR=%~d0%~p0%
+"%DIR%rh.exe" /d=bob /vf="%DIR%..\..\code_drop\RoundhousE\lib\roundhouse.dll" /r="http://roundhouse.googlecode.com/svn"
+```
+   
 ![Global Versions](images/RhVersioning.png "Global Versions")  
   
 ```
