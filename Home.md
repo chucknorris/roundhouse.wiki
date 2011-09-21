@@ -31,9 +31,10 @@ RoundhousE is a database migrations engine that uses plain old sql to migrate a 
 ## Databases Supported  
 RoundhousE integrates with the following database types:  
  
-* SQLServer 2000/2005/2008 including express editions  
-* [[Oracle]] 9i/10g/11g
-* MySQL (coming very soon)  
+* SQLServer 2000 (database type is `sql2000`)  
+* SQLServer 2005/2008 including express editions (database type is `sqlserver` and also the default)  
+* [[Oracle]] 9i/10g/11g (database type is `oracle`)  
+* MySQL (database type is `mysql`) **Coming Very Soon**  
   
 ## Mailing List
 There is a mailing list that encompasses all of the ChuckNorrisFramework - <http://groups.google.com/group/chucknorrisframework>
