@@ -24,7 +24,7 @@ CREATE PROCEDURE [ss].[usp_GetAllThis]
 ```sql  
 /* This is the create if not exists part */  
 DECLARE @Name VarChar(100),@Type VarChar(20), @Schema VarChar(20)
-SELECT @Name = 'usp_GetAllThis',@Type = 'PROCEDURE',SET @Schema = 'ss'
+SELECT @Name = 'usp_GetAllThis', @Type = 'PROCEDURE', @Schema = 'ss'
 
 IF NOT EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(@Schema + '.' +  @Name))
 BEGIN
