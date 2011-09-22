@@ -32,7 +32,7 @@ BEGIN
   SET @SQL = 'CREATE ' + @Type + ' ' + @Schema + '.' + @Name + ' AS SELECT * FROM sys.objects'
   EXECUTE(@SQL)
 END 
-Print 'Updating ' + @Type + ' ' + @Schema + '.' + @Name
+PRINT 'Updating ' + @Type + ' ' + @Schema + '.' + @Name
 GO
 
 /* Then all you do is set up alter like below */
