@@ -13,19 +13,19 @@ If you use NHibernate or Fluent NHibernate to define your domain model, you can 
 1. OPTIONAL: Add a project reference to your application's DLL that has the conventions (could be the same as the step above).    
 1. Set up the following code (already at the top of RefreshDatabase.cs):  
 ```c#
-private static bool _isThisInitialDevelopment = true; //are you in greenfield or have you been to production?
-private static string _nameOfScript = "0001_CreateTables_NH.sql"; //"0002_AlterTables_NH.sql" //name of the script that will be created by nhibernate SchemaExport/SchemaUpdate - this will change the most over time as you move into maintenance
-//roundhouse information
+private static bool _isThisInitialDevelopment = true; //are you in greenfield or have you been to production?  
+private static string _nameOfScript = "0001_CreateTables_NH.sql"; //"0002_AlterTables_NH.sql" //name of the script that will be created by nhibernate SchemaExport/SchemaUpdate - this will change the most over time as you move into maintenance  
+//roundhouse information  
 private static string _databaseName = "__REPLACE__"; //name of your database on your local default instance
 private static string _pathToSqlScripts = @"..\..\..\__REPLACE__"; //This is the path to your scripts folder where Up/Views/Functions/Sprocs are the next folder below. This is a relative path from bin\Debug. The three sets of parent folders already here should get it out of your project folder so you can traverse into the database project folder.
-private static string _repositoryPath = "__REPLACE__"; //The path to your source control repository. Used only for information sake.
-//restore 
+private static string _repositoryPath = "__REPLACE__"; //The path to your source control repository. Used only for information sake.  
+//restore   
 private static bool _restoreDuringMaintenance = true; //you want to restore if you have a production backup that is small enough. Otherwise you get into a bit more advanced scenario that this package doesn't cover well
-private static string _pathToRestore = @"\\\\__REPLACE__.bak"; //this is the path to the restore file, likely on the network so everyone can get to it
-//Note: Add a reference to the project that has the Mappings/Conventions
-private static string _mappingsAssemblyPath = @".\__REPLACE__.dll"; //After adding a reference, the file will be in the build directory, so you can just add the name of the dll here.
-private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you don't have a conventions assembly, just use the same DLL you just used for mappings.
-```
+private static string _pathToRestore = @"\\\\__REPLACE__.bak"; //this is the path to the restore file, likely on the network so everyone can get to it  
+//Note: Add a reference to the project that has the Mappings/Conventions  
+private static string _mappingsAssemblyPath = @".\__REPLACE__.dll"; //After adding a reference, the file will be in the build directory, so you can just add the name of the dll here.  
+private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you don't have a conventions assembly, just use the same DLL you just used for mappings.  
+```  
   
 ## Running it
 1. Whenever you have made mappings/conventions changes to your project or have updated database sql files, you can just run the project you created for instant local feedback.  
