@@ -11,7 +11,8 @@ If you use NHibernate or Fluent NHibernate to define your domain model, you can 
 1. Set the start up program to `RefreshDatabase.Main()`.  
 1. Add a project reference to your application's DLL that has the Fluent Mappings (and/or HBMs)  
 1. OPTIONAL: Add a project reference to your application's DLL that has the conventions (could be the same as the step above).    
-1. Set up the following code (already at the top of RefreshDatabase.cs):  
+1. Set up the following code (already at the top of RefreshDatabase.cs): 
+ 
 ```c#
 private static bool _isThisInitialDevelopment = true; //are you in greenfield or have you been to production?  
 private static string _nameOfScript = "0001_CreateTables_NH.sql"; //"0002_AlterTables_NH.sql" //name of the script that will be created by nhibernate SchemaExport/SchemaUpdate - this will change the most over time as you move into maintenance  
