@@ -10,4 +10,4 @@ During initial development, it is suggested you use **DropCreate** mode. That me
   
 When you go to your integration point where you can no longer drop and create a database, you run RoundhousE in **Normal** mode.  This means you are just applying new scripts (and the first time you are creating a database as well).  
   
-Once you have gone to production, you switch from **DropCreate** to **Restore** mode if your database is small enough. If not, you can continue with the idea a maintenance mode by switching to a new script name that you are making changes to.  
+Once you have gone to production, you switch from **DropCreate** to **RestoreRun** mode if your database is small enough. If not, you can continue with the idea a maintenance mode by switching to a new script name that you are making changes to. You can also backup the structure only (and some of the lookup data if you use a tool like LiteSpeed) and restore from that.  
