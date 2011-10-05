@@ -4,7 +4,7 @@ RoundhousE has three modes
 
 * Normal  
 * DropCreate  
-* Restore  
+* RestoreRun  
   
 During initial development, it is suggested you use **DropCreate** mode. That means you execute a drop of a database and recreate it every time. This is suggested because you are working on the same script and making changes to it as you go, therefore you want that script to be able to change and RH is a migrator that by default does not allow you to change a script once it is run.  
   
