@@ -43,3 +43,6 @@ Since RH is useful in every environment along the way, having the ability to tes
 ### Not A Code Migrator
 RH is not a code migrator (yet). If you are looking for a code migrator, there are quite a few good tools out there, including FluentMigrator and Mig#, and Entity Framework Code Migrations.  
   
+### No GUI
+RH does not have a GUI tool (yet). All of it's runs are done with the executable or some run you kick off with the embeddable DLL.  
+  
