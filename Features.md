@@ -53,7 +53,11 @@ RH supports more than just SQL Server and it is adding more items to that list a
   
 ## Disadvantages of RH
 ### No Down
-RH does not support the concept of going down in migrations (yet). To get around this idea, you can take backups (if you can do backups) of your database and then run the migrator. If things go wrong, you can just restore the backup. One thing we have also done in the past was to fix the bad script and rerun the migrator, moving Up.  
+RH does not support the concept of going down in migrations (yet).  
+  
+Doing a real down is nearly impossible if you delete a column and need to bring it back. The best approach to a real "down" concept is to backup the database prior to running any migrations (if backups are possible). If things go wrong, you can just restore the backup. 
+
+Another alternative that we have also done in the past was to fix a bad script and rerun the migrator. Be aware this is still an up migration though.  
   
 Since RH is useful in every environment along the way, having the ability to test your scripts over and over again really reduces the possibility for errors and a necessity for down. That said, it does happen, and knowing what RH will/will not support is important.  
   
@@ -64,5 +68,5 @@ RH is not a code migrator (yet). If you are looking for a code migrator, there a
 RH only migrates to the latest version set of the sql scripts you are giving it at run time. If you are using the output of a build or source, you can get to specific versions by deploying an older build.  
   
 ### No GUI
-RH does not have a GUI tool (yet). All of it's runs are done with the executable or some run you kick off with the embeddable DLL.  
+RH does not have a GUI tool (yet). All of it's runs are done with the executable or some run you kick off with the embeddable DLL. Most people that use the tool do not find this a limitation as batch files are provided as examples.  
   
