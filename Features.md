@@ -27,6 +27,9 @@ RH speeds up your development process. You can use RH with NHibernate to refresh
 ### Runs on Just the .NET Framework (No SMO required)
 RH runs on just the .NET framework. This means you don’t need SMO installed like some other migrators require.  
 
+### Batch Terminator (GO) Separation
+RH still splits correctly when the GO keyword is in SQL files, which ADO.NET does not like. With Oracle, the rules shift a little, but RH still splits when necessary.  
+  
 ### There is nothing to install
 You can just download the bits of RoundhousE and start using it. No installation necessary.  
   
