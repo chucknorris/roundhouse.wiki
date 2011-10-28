@@ -44,6 +44,9 @@ Since RH is useful in every environment along the way, having the ability to tes
 ### Not A Code Migrator
 RH is not a code migrator (yet). If you are looking for a code migrator, there are quite a few good tools out there, including FluentMigrator and Mig#, and Entity Framework Code Migrations.  
   
+### Does Not Migrate to a Specific Version 
+RH only migrates to the latest version set of the sql scripts you are giving it at run time. If you are using the output of a build or source, you can get to specific versions by deploying an older build.  
+  
 ### No GUI
 RH does not have a GUI tool (yet). All of it's runs are done with the executable or some run you kick off with the embeddable DLL.  
   
