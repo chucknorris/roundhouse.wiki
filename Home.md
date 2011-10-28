@@ -6,6 +6,8 @@ It seeks to solve both maintenance concerns and ease of deployment. We follow so
 
 We also subscribe to the idea of versioning your database how you want. Version it using the same version as your code base by pointing RH to one of your DLLs. Version it however you want by passing it an xml file and telling it the xpath to the version. Version it based on source control revisions. How sweet is it when you can version the database according to your current source control version?  
 
+**“Because everyone wants to kick their database, but sometimes kicking your database is a good thing!”**
+
 ## What is RoundhousE?
 RoundhousE is a database migrations engine that uses plain old SQL Scripts to transition a database from one version to another. RoundhousE currently works with Oracle, SQL Server (2000/2005/2008/Express), Access, MySQL, and soon SQLite and PostgreSQL. It comes in the form of a tool, MSBuild, and an embeddable DLL. While someone is working on a GUI, there is no visual tool at the current time.  
   
