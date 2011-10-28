@@ -71,4 +71,5 @@ RH only migrates to the latest version set of the sql scripts you are giving it 
 RH does not have a GUI tool (yet). All of it's runs are done with the executable or some run you kick off with the embeddable DLL. Most people that use the tool do not find this a limitation as batch files are provided as examples.  
   
 ## Other Parting Thoughts
-RH was featured in the book [Continuous Integration in .NET](http://www.manning.com/kawalerowicz/)
+RH was featured in the book [Continuous Integration in .NET](http://www.manning.com/kawalerowicz/). This is really just cool points.  
+  
