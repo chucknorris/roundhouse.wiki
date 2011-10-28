@@ -37,7 +37,7 @@ You can just download the bits of RoundhousE and start using it. No installation
 It costs you nothing to use, the license is developer friendly (Apache 2.0). So you can use it with confidence at your place of business without worry that you haven't met some agreement.  
   
 ### Open Source
-Find a bug? Fix it and submit a path. Or let us know on the [issues](https://github.com/chucknorris/roundhouse/issues) list.  You want to discuss something about dk? Drop us a line on the [mailing list](http://groups.google.com/group/chucknorrisframework)
+Find a bug? Fix it and submit a path. Or let us know on the [issues](https://github.com/chucknorris/roundhouse/issues) list.  You want to discuss something about RH? Drop us a line on the [mailing list](http://groups.google.com/group/chucknorrisframework)
   
 ### Built for SOx (Sarbanes Oxley)
 RH was originally built to meet the needs of SOx for the contributors. We found no other free tool at the time that could answer SOx auditing questions in the same way that RH can. When RH runs, it keeps track of exactly what was run in both the database and on the file system. It provides a log during execution and saves that log on the file system for later retrieval by auditors.
