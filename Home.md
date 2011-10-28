@@ -8,6 +8,7 @@ We also subscribe to the idea of versioning your database how you want. Version 
 
 ## What is RoundhousE?
 RoundhousE is a database migrations engine that uses plain old sql to migrate a database.  
+See [[Features]] to learn what separates RoundhousE from other migration frameworks.  
 
 ## Using RoundhousE
 [[Getting Started|GettingStarted]]  
