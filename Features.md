@@ -1,6 +1,6 @@
 #Features of RoundhousE
 
-This describes both advantages and disadvantages of RH. You should understand both its strengths and weaknesses to understand if RH is something you can use in your organization.
+This describes both advantages and limitations of RH. You should understand both its strengths and weaknesses to understand if RH is something you can use in your organization.
 
 ## Advantages of RH
 ### Convention Over Configuration
@@ -51,7 +51,7 @@ RH is set up to make DBAs life easier as well. If you have thousands of stored p
 ### Supports Multiple Database Types
 RH supports more than just SQL Server and it is adding more items to that list all the time.  
   
-## Disadvantages of RH
+## Limitations of RH
 ### No Down
 RH does not support the concept of going down in migrations (yet).  
   
