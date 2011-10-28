@@ -1,6 +1,8 @@
 #Features of RoundhousE
 
-## Features
+This describes both advantages of RH and disadvantages. You should understand both it's strengths and weaknesses to understand if RH is something you can use in your organization.
+
+## Advantages of RH
 ### Convention Over Configuration
 RH subscribes to the idea of convention over configuration, which means you can pass the migrator very few configuration options to get it to work (rh.exe /d dbname), but pass as many options as necessary to meet your conventions. Say you don’t like the tables or folder names that RH uses, you can override those to whatever you want.  See [[ConfigurationOptions]].  
   
@@ -34,7 +36,15 @@ It costs you nothing to use, the license is developer friendly (Apache 2.0). So 
 ### Open Source
 Find a bug? Fix it and submit a path. Or let us know on the [issues](https://github.com/chucknorris/roundhouse/issues) list.  You want to discuss something about dk? Drop us a line on the [mailing list](http://groups.google.com/group/chucknorrisframework)
   
+### Built for SOx (Sarbanes Oxley)
+RH was originally built to meet the needs of SOx for the contributors. We found no other free tool at the time that could answer SOx auditing questions in the same way that RH can. When RH runs, it keeps track of exactly what was run in both the database and on the file system. It provides a log during execution and saves that log on the file system for later retrieval by auditors.
 
+### Does Not Constrain Developers
+RH has many conventions, but the developers realize that not everyone is in the same situation. Therefore RH can meld to your expectations.  
+  
+### Runs Only Changes
+RH is set up to make DBAs life easier as well. If you have thousands of stored procedures, views, functions, you don't want to wait for a tool to run them all. RH only runs the files that have changed since the last time it ran. There is an [[override switch for this|ConfigurationOptions]] in case this doesn't meet your conventions.     
+  
 ## Disadvantages of RH
 ### No Down
 RH does not support the concept of going down in migrations (yet). To get around this idea, you can take backups (if you can do backups) of your database and then run the migrator. If things go wrong, you can just restore the backup. One thing we have also done in the past was to fix the bad script and rerun the migrator, moving Up.  
