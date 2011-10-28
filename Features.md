@@ -43,7 +43,10 @@ RH was originally built to meet the needs of SOx for the contributors. We found 
 RH has many conventions, but the developers realize that not everyone is in the same situation. Therefore RH can meld to your expectations.  
   
 ### Runs Only Changes
-RH is set up to make DBAs life easier as well. If you have thousands of stored procedures, views, functions, you don't want to wait for a tool to run them all. RH only runs the files that have changed since the last time it ran. There is an [[override switch for this|ConfigurationOptions]] in case this doesn't meet your conventions.     
+RH is set up to make DBAs life easier as well. If you have thousands of stored procedures, views, functions, you don't want to wait for a tool to run them all. RH only runs the files that have changed since the last time it ran. There is an [[override switch for this|ConfigurationOptions]] in case this doesn't meet your conventions.  
+  
+### Supports Multiple Database Types
+RH supports more than just SQL Server and it is adding more items to that list all the time.  
   
 ## Disadvantages of RH
 ### No Down
