@@ -1,6 +1,6 @@
 #Features of RoundhousE
 
-This describes both advantages of RH and disadvantages. You should understand both it's strengths and weaknesses to understand if RH is something you can use in your organization.
+This describes both advantages and disadvantages of RH. You should understand both it's strengths and weaknesses to understand if RH is something you can use in your organization.
 
 ## Advantages of RH
 ### Convention Over Configuration
