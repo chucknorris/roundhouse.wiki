@@ -61,6 +61,8 @@ Another alternative that we have also done in the past was to fix a bad script a
   
 Since RH is useful in every environment along the way, having the ability to test your scripts over and over again really reduces the possibility for errors and a necessity for down. That said, it does happen, and knowing what RH will/will not support is important.  
   
+RH does things a different way that will feel very natural during development so you don't miss the idea of a down migration. See [[RoundhousEModes]] and [[Refresh Database|Roundhouserefreshdatabasefnh]].   
+  
 ### Not A Code Migrator
 RH is not a code migrator (yet). If you are looking for a code migrator, there are quite a few good tools out there, including FluentMigrator and Mig#, and Entity Framework Code Migrations.  
   
