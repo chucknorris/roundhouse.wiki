@@ -75,6 +75,9 @@ RH only migrates to the latest version set of the sql scripts you are giving it 
 ### No GUI
 RH does not have a GUI tool (yet). All of it's runs are done with the executable or some run you kick off with the embeddable DLL. Most people that use the tool do not find this a limitation as batch files are provided as examples.  
   
+### Not a Database Modeling Tool
+RH is not a db modeling tool. You can use your db modeling tool to generate scripts and then use RH to migrate the database though. Remember that RH is only as good as those change scripts that are generated, though.  
+  
 ## Other Parting Thoughts
 RH was featured in the book [Continuous Integration in .NET](http://www.manning.com/kawalerowicz/). This is really just for cool points.  
   
