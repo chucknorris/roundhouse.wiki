@@ -6,6 +6,9 @@ This describes both advantages and limitations of RH. You should understand both
 ### Convention Over Configuration
 RH subscribes to the idea of convention over configuration, which means you can pass the migrator very few configuration options to get it to work (rh.exe /d dbname), but pass as many options as necessary to meet your conventions. Say you don’t like the tables or folder names that RH uses, you can override those to whatever you want.  See [[ConfigurationOptions]].  
   
+### Plain Old SQL Scripts  
+There is nothing new for you to learn. Start using the scripts you already know. And your DBAs already know.  
+  
 ### Version Your Way
 RH versions the database how you want it versioned. You can supply it with a DLL path for it to pull the file version from. You can give it an XML file and XPath, or you can use the highest script number in the up folder. You can also just use a sequence based (non-global) form of passive versioning. See [[Versioning]].  
   
