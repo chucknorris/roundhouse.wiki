@@ -3,6 +3,9 @@
 This describes both advantages and limitations of RH. You should understand both its strengths and weaknesses to understand if RH is something you can use in your organization.
 
 ## Advantages of RH
+### Supports Multiple Database Types
+RH supports more than just SQL Server and it is adding more items to that list all the time. RH supports SQLServer 2000-current (including express editions), Oracle, Access, MySQL, SQLite, PostgreSQL   
+  
 ### Convention Over Configuration
 RH subscribes to the idea of convention over configuration, which means you can pass the migrator very few configuration options to get it to work (rh.exe /d dbname), but pass as many options as necessary to meet your conventions. Say you don’t like the tables or folder names that RH uses, you can override those to whatever you want.  See [[ConfigurationOptions]].  
   
@@ -50,9 +53,6 @@ RH has many conventions, but the developers realize that not everyone is in the 
   
 ### Runs Only Changes
 RH is set up to make DBAs life easier as well. If you have thousands of stored procedures, views, functions, you don't want to wait for a tool to run them all. RH only runs the files that have changed since the last time it ran. There is an [[override switch for this|ConfigurationOptions]] in case this doesn't meet your conventions.  
-  
-### Supports Multiple Database Types
-RH supports more than just SQL Server and it is adding more items to that list all the time.  
   
 ## Limitations of RH
 ### No Down
