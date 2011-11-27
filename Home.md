@@ -39,9 +39,9 @@ RoundhousE integrates with the following database types:
 * SQLServer 2000 (database type is `sql2000`)  
 * SQLServer 2005/2008 including express editions (database type is `sqlserver` and also the default)  
 * [[Oracle]] 9i/10g/11g (database type is `oracle`)  
-* MySQL (database type is `mysql`) **New in v0.8.5**  
-* PostgreSQL (database type is `postgres`) **New in v0.8.5**  
-* SQLite (database type is `sqlite`) **New in v0.8.5**  
+* MySQL (database type is `mysql`) - **New in v0.8.5!**  
+* PostgreSQL (database type is `postgres`) - **New in v0.8.5!**  
+* SQLite (database type is `sqlite`) - **New in v0.8.5!**  
   
 ## Mailing List
 There is a mailing list that encompasses all of the ChuckNorrisFramework - <http://groups.google.com/group/chucknorrisframework>
