@@ -111,4 +111,4 @@ Downloads are available on [Google Code](http://code.google.com/p/roundhouse/dow
 * Fixed an issue with holding connections - see [issue 7](http://code.google.com/p/roundhouse/issues/detail?id=7) for details. (r74)  
 * Added the ability to run with transactions  
 
-### Prior releases are not tracked here.  
+# Prior releases are not tracked here.  
