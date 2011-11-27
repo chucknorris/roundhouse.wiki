@@ -1,5 +1,8 @@
 #Release Notes 
 
+## Release Downloads
+Downloads are available on [Google Code](http://code.google.com/p/roundhouse/downloads/list).  
+  
 ## 0.8.5
 [Google Code](http://code.google.com/p/roundhouse/issues/list?can=1&q=milestone=Release0.8.5)  & [Github](https://github.com/chucknorris/roundhouse/issues?labels=v0.8.5&sort=created&direction=desc&state=closed&page=1) have the details.  
 
@@ -94,7 +97,7 @@
 * Environment awareness - RH determines an environment file first that it has ".ENV." in the file name and then if it is the proper environment file based on whether the file also contains the specific environment name. For example LOCAL.0001_DoSomething.ENV.sql will run in the LOCAL environment but no where else.  
 * Runs permissions files every time regardless of changes.  
   
-# 0.0.0.85  
+## 0.0.0.85  
 * Added synonyms for database types - see [issue 10](http://code.google.com/p/roundhouse/issues/detail?id=10) for details. (r85)  
 * Removed some of the logging - no more event logging for limited permissions running (r83)  
   
