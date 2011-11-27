@@ -14,6 +14,16 @@ RoundhousE is a database migrations engine that uses plain old SQL Scripts to tr
 See [[Features]] to learn what separates RoundhousE from other migration frameworks.  
 [[Release Notes|ReleaseNotes]]  
   
+## Databases Supported  
+RoundhousE integrates with the following database types:  
+ 
+* SQLServer 2000 (database type is `sql2000`)  
+* SQLServer 2005/2008 including express editions (database type is `sqlserver` and also the default)  
+* [[Oracle]] 9i/10g/11g (database type is `oracle`)  
+* MySQL (database type is `mysql`) - **New in v0.8.5!**  
+* PostgreSQL (database type is `postgres`) - **New in v0.8.5!**  
+* SQLite (database type is `sqlite`) - **New in v0.8.5!**  
+  
 ## Using RoundhousE
 [[Getting Started|GettingStarted]]  
 [[Configuration Options|ConfigurationOptions]]   
@@ -32,16 +42,7 @@ See [[Features]] to learn what separates RoundhousE from other migration framewo
 [[RoundhousE + NHibernate == Rebuild Your Database Inside Visual Studio!|RoundhousERefreshDatabaseFNH]] - Speed up your Development!
   
 ## Get RoundhousE
-[[Ways to get RoundhousE|GetRoundhousE]]
-## Databases Supported  
-RoundhousE integrates with the following database types:  
- 
-* SQLServer 2000 (database type is `sql2000`)  
-* SQLServer 2005/2008 including express editions (database type is `sqlserver` and also the default)  
-* [[Oracle]] 9i/10g/11g (database type is `oracle`)  
-* MySQL (database type is `mysql`) - **New in v0.8.5!**  
-* PostgreSQL (database type is `postgres`) - **New in v0.8.5!**  
-* SQLite (database type is `sqlite`) - **New in v0.8.5!**  
+[[Ways to get RoundhousE|GetRoundhousE]]  
   
 ## Mailing List
 There is a mailing list that encompasses all of the ChuckNorrisFramework - <http://groups.google.com/group/chucknorrisframework>
