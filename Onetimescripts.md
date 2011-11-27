@@ -1,6 +1,10 @@
 # One Time Scripts
 
-## RunAfterCreateDatabase/Up/Down Folder
+## Folders  
+* RunAfterCreateDatabase
+* Up
+* Down
+  
 Scripts that are found in the up (or down when that is implemented) are one time scripts. That means they are only ever run once.
 
 ## What goes in the Up Folder?
