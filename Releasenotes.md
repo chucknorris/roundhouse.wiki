@@ -3,7 +3,7 @@
 ## Release Downloads
 Downloads are available on [Google Code](http://code.google.com/p/roundhouse/downloads/list).  
   
-## 0.8.5
+## 0.8.5.367
 [Google Code](http://code.google.com/p/roundhouse/issues/list?can=1&q=milestone=Release0.8.5)  & [Github](https://github.com/chucknorris/roundhouse/issues?labels=v0.8.5&sort=created&direction=desc&state=closed&page=1) have the details.  
 
 * FIX: KeyNotFoundException in NHibernateSessionFactoryBuilder. See [issue 59] (http://code.google.com/p/roundhouse/issues/detail?id=59) for details. (r361)  
