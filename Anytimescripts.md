@@ -1,6 +1,14 @@
 # Anytime Scripts
 
-## AlterDatabase/Functions/Views/Sprocs/Indexes/etc
+## Folders
+* AlterDatabase - **New in v0.8.5!**
+* RunFirstAfterUpdate
+* Functions
+* Views
+* Sprocs
+* Indexes - **New in v0.8.5!**
+* RunAfterOtherAnyTimeScripts
+  
 Anytime scripts are scripts that are run anytime they have changes. That means RH automatically detects new files and changes in files and runs when it finds changes.  
 
 
