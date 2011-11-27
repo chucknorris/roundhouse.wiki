@@ -6,7 +6,26 @@ Downloads are available on [Google Code](http://code.google.com/p/roundhouse/dow
 ## 0.8.5
 [Google Code](http://code.google.com/p/roundhouse/issues/list?can=1&q=milestone=Release0.8.5)  & [Github](https://github.com/chucknorris/roundhouse/issues?labels=v0.8.5&sort=created&direction=desc&state=closed&page=1) have the details.  
 
-*   
+* FIX: KeyNotFoundException in NHibernateSessionFactoryBuilder. See [issue 59] (http://code.google.com/p/roundhouse/issues/detail?id=59) for details. (r361)  
+* RH now works with SQLite. See details https://github.com/chucknorris/roundhouse/issues/21 (r360)  
+* FIX: Transactions not working with restore. See details https://github.com/chucknorris/roundhouse/issues/26 (r357)  
+* FIX: Fixed a nasty bug with SQL Server where it tries to hold a connection (interferes with drop/create mode) and gives a transport error. See details https://github.com/chucknorris/roundhouse/issues/12 (r357)  
+* Script Number Versioning. See details https://github.com/chucknorris/roundhouse/pull/25 (r356)  
+* FIX: Custom create script should split batch statements. See details https://github.com/chucknorris/roundhouse/issues/22 (r353)  
+* Almost everything is now ilmerged internalized. See details https://github.com/chucknorris/roundhouse/issues/8 and https://github.com/chucknorris/roundhouse/issues/15 (r350)  
+* FIX: Cannot drop databases with snapshots. See details https://github.com/chucknorris/roundhouse/pull/13 (r349)  
+* Create database custom script can handle file paths. See details https://github.com/chucknorris/roundhouse/pull/17 (r348)  
+* FIX: SQL Server 2000 needs to create all of its tables. See details https://github.com/chucknorris/roundhouse/issues/18 (r346)  
+* RH assemblies are now signed. See details https://github.com/chucknorris/roundhouse/issues/14 (r342)  
+* FIX: Removed the temporary log location. See details https://github.com/chucknorris/roundhouse/issues/7 (r340)  
+* Restores are a bit smarter about moving files to a default location when one has not been specified. See details https://github.com/chucknorris/roundhouse/issues/9 or [issue 13](http://code.google.com/p/roundhouse/issues/detail?id=13) (r336)  
+* FIX: Do not run token replacement on empty text. See details https://github.com/chucknorris/roundhouse/issues/10 (r330)  
+* Custom Scripts also run token replacement (r321)  
+* Two new switches available, CommandTimeout and CommandTimeoutAdmin! (r329)  
+* FIX: Migrate doesn't try to configure log4net now (causes issues w/libraries that do) (r326)  
+* Two new folders available: Indexes and AlterDatabase. See details for alter database https://github.com/chucknorris/roundhouse/issues/6 (r324)  
+* FIX: Included sample for Oracle doesn't work. See [issue 55] (http://code.google.com/p/roundhouse/issues/detail?id=55) for details. (r322)  
+* RH now works with MySQL. Thanks Diyan. See details https://github.com/chucknorris/roundhouse/pull/3 (r320)    
  
 ## 0.8.0.300
 * RH now does token replacement in the sql files using '{{PropertyName}}'. See [issue 33] (http://code.google.com/p/roundhouse/issues/detail?id=33) for details. (r299)  
