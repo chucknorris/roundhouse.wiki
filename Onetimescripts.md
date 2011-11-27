@@ -1,7 +1,7 @@
 # One Time Scripts
 
 ## Folders  
-* RunAfterCreateDatabase
+* RunAfterCreateDatabase -**New in v0.8.5!**
 * Up
 * Down
   
