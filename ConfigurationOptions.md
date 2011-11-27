@@ -72,4 +72,6 @@ See [[Versioning]]
 * -t, --trx, --transaction, --wt, --withtransaction | **WithTransaction** - This instructs RH to run inside of a transaction. Defaults to `false`.
 * --simple | **RecoveryModeSimple** - This instructs RH to set the database recovery mode to simple recovery. Only works with SqlServer. Defaults to `false`.
 * --debug | **Debug** - This instructs RH to write out all messages. Defaults to `false`.
-* --runallanytimescripts, --forceanytimescripts | **RunAllAnyTimeScripts** - This instructs RH to run any time scripts every time it is run. Defaults to `false`.
+* --runallanytimescripts, --forceanytimescripts | **RunAllAnyTimeScripts** - This instructs RH to run any time scripts every time it is run. Defaults to `false`.  
+* --disabletokens, --disabletokenreplacement | **DisableTokenReplacement** - This instructs RH to not perform token replacement {{somename}}. Defaults to `false`. **New in v0.8.5!**  
+* --searchallinsteadoftraverse, --searchallsubdirectoriesinsteadoftraverse | **SearchAllSubdirectoriesInsteadOfTraverse** - Each Migration folder's subdirectories are traversed by default. This option pulls back scripts from the main directory and all subdirectories at once. Defaults to `false`. **New in v0.8.5!**  
