@@ -8,7 +8,7 @@ At a minimum you just need to tell RoundhousE your database name. It will deploy
 ```
 rh /d bob
 ```
-The command above would create a database named bob on the local sql server (default instance) using a trusted connection. You can also pass a connection string.  
+The command above would create a database named bob on the local sql server (default instance) using a trusted connection. If you are using PostgreSQL or MySQL and not in silent mode, it will stop and ask you for the user/password (**New in v0.8.5**). You can also pass a connection string.  
  
 ## Full Configuration
 
@@ -24,8 +24,8 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 * -f, --files, --sqlfilesdirectory=VALUE |  **SqlFilesDirectory** - The directory where your SQL scripts are. Defaults to `.\`.
 * -s, --server, --servername, --instance, --instancename=VALUE | **ServerName** - The server and instance you would like to run on. (local) and (local)\SQL2008 are both valid values. Defaults to `(local)`.
 * --csa, --connstringadmin, --connectionstringadministration=VALUE | **ConnectionStringAdministration** - This is used for connecting to master when you may have a different uid and password than normal.
-* --ct, --commandtimeout=VALUE | **CommandTimeout** - This is the timeout when commands are run. This is not for admin commands or restore. Defaults to `60`.
-* --cta, --commandtimeoutadmin=VALUE | **CommandTimeoutAdministration** - This is the timeout when administration commands are run (except for restore, which has its own). Defaults to `300`.
+* --ct, --commandtimeout=VALUE | **CommandTimeout** - This is the timeout when commands are run. This is not for admin commands or restore. Defaults to `60`. **New in v0.8.5!**  
+* --cta, --commandtimeoutadmin=VALUE | **CommandTimeoutAdministration** - This is the timeout when administration commands are run (except for restore, which has its own). Defaults to `300`. **New in v0.8.5!**  
 * --dt, --dbt, --databasetype=VALUE | **DatabaseType** - Tells RH what type of database it is running on. This is a plugin model. This is the fully qualified name of a class that implements the interface roundhouse.sql.Database, roundhouse. If you have your own assembly, just set it next to rh.exe and set this value appropriately. Defaults to `sqlserver` which is a synonym for `roundhouse.databases.sqlserver.SqlServerDatabase, roundhouse.databases.sqlserver`.
 * --env, --environment, --environmentname=VALUE | **EnvironmentName** - This allows RH to be environment aware and only run scripts that are in a particular environment based on the namingof the script. **LOCAL**.something**.ENV.**sql would only be run in the `LOCAL` environment. Defaults to `LOCAL`.
 * -o, --output, --outputpath=VALUE | **OutputPath** - This is where everything related to the migration is stored. This includes any backups, all items that ran, permission dumps, logs, etc. Defaults to a special folder, common application data with roundhouse as subdirectory, i.e. `C:\ProgramData\RoundhousE`.
@@ -41,14 +41,14 @@ See [[Versioning]]
 * --vx, --versionxpath=VALUE | **VersionXPath** - Works in conjunction with an XML version file. Defaults to `//buildInfo/version`.
 
 ### Folder locations
-* --ad, --alterdatabase, --alterdatabasefolder, --alterdatabasefoldername=DatabaseName | **AlterDatabaseFolderName** - The name of the folder where you keep your alter database scripts. Read up on token replacement. You will want to use `{{DatabaseName}}` here instead of specifying a database name. Will recurse through subfolders. Defaults to `alterDatabase`.
-* --racd, --runaftercreatedatabase, --runaftercreatedatabasefolder, --runaftercreatedatabasefoldername=VALUE | **RunAfterCreateDatabaseFolderName** - The name of the folder where you will keep scripts that ONLY run after a database is created.  Will recurse through subfolders. Defaults to `runAfterCreateDatabase`.  
+* --ad, --alterdatabase, --alterdatabasefolder, --alterdatabasefoldername=DatabaseName | **AlterDatabaseFolderName** - The name of the folder where you keep your alter database scripts. Read up on token replacement. You will want to use `{{DatabaseName}}` here instead of specifying a database name. Will recurse through subfolders. Defaults to `alterDatabase`. **New in v0.8.5!**  
+* --racd, --runaftercreatedatabase, --runaftercreatedatabasefolder, --runaftercreatedatabasefoldername=VALUE | **RunAfterCreateDatabaseFolderName** - The name of the folder where you will keep scripts that ONLY run after a database is created.  Will recurse through subfolders. Defaults to `runAfterCreateDatabase`. **New in v0.8.5!**    
 * -u, --up, --upfolder, --upfoldername=VALUE | **UpFolderName** - The name of the folder where you keep your update scripts. Will recurse through subfolders. Defaults to `up`.
 * --rf, --runfirst, --runfirstfolder, --runfirstafterupdatefolder, --runfirstafterupdatefoldername=VALUE | **RunFirstAfterUpdateFolderName** - The name of the folder where you keep any functions, views, or sprocs that are order dependent. If you have a function that depends on a view, you definitely need the view in this folder. Will recurse through subfolders. Defaults to `runFirstAfterUp`.
 * --fu, --functions, --functionsfolder, --functionsfoldername=VALUE | **FunctionsFolderName** - The name of the folder where you keep your functions. Will recurse through subfolders. Defaults to `functions`.
 * --vw, --views, --viewsfolder, --viewsfoldername=VALUE | **ViewsFolderName** - The name of the folder where you keep your views. Will recurse through subfolders. Defaults to `views`.
 * --sp, --sprocs, --sprocsfolder, --sprocsfoldername=VALUE | **SprocsFolderName** - The name of the folder where you keep your stored procedures. Will recurse through subfolders. Defaults to `sprocs`.
-* --ix, --indexes, --indexesfolder, --indexesfoldername=VALUE | **IndexesFolderName** - The name of the folder where you keep your indexes. Will recurse through subfolders. Defaults to `indexes`.
+* --ix, --indexes, --indexesfolder, --indexesfoldername=VALUE | **IndexesFolderName** - The name of the folder where you keep your indexes. Will recurse through subfolders. Defaults to `indexes`. **New in v0.8.5!**  
 * --ra, --runAfterOtherAnyTimeScripts, --runAfterOtherAnyTimeScriptsfolder, --runAfterOtherAnyTimeScriptsfoldername=VALUE | **RunAfterOtherAnyTimeScriptsFolderName** - The name of the folder where you keep scripts that will be run after all of the other any time scripts complete. Will recurse through subfolders. Defaults to `runAfterOtherAnyTimeScripts`.
 * -p, --permissions, --permissionsfolder, --permissionsfoldername=VALUE | **PermissionsFolderName** - The name of the folder where you keep your permissions scripts. Will recurse through subfolders. Defaults to `permissions`.
 
