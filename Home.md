@@ -12,6 +12,7 @@ RoundhousE is an automated database deployment (change management) system that a
 RoundhousE is a database migrations engine that uses plain old SQL Scripts to transition a database from one version to another. RoundhousE currently works with Oracle, SQL Server (2000/2005/2008/Express), Access, MySQL, and soon SQLite and PostgreSQL. It comes in the form of a tool, MSBuild, and an embeddable DLL. While someone is working on a GUI, there is no visual tool at the current time.  
   
 See [[Features]] to learn what separates RoundhousE from other migration frameworks.  
+[[Release Notes|ReleaseNotes]]  
   
 ## Using RoundhousE
 [[Getting Started|GettingStarted]]  
