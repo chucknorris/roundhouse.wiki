@@ -29,7 +29,7 @@ In the image above you notice how version is always zero. The id increments up t
   
 ```
 SET DIR=%~d0%~p0%
-"%DIR%rh.exe" /d=bob /vf="sql" /r="http://roundhouse.googlecode.com/svn"
+"%DIR%rh.exe" /d=bob /vf="sql"
 ```
   
 ### XML Based - Global
