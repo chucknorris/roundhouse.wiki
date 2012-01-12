@@ -9,7 +9,7 @@ It is recommended you use a versioning technique that applies globally to all in
 When you supply nothing:  
 
 * **VersionFile** = "_BuildInfo.xml"  
-* **VerionXPath** = "//buildInfo/version"  
+* **VersionXPath** = "//buildInfo/version"  
   
 ###Sequence Number Based - Non-Global 
   
