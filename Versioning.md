@@ -51,7 +51,7 @@ Versioning
  Versioning TestRoundhousE database with version 0.8.0.305 based on http://roundhouse.googlecode.com/svn.
 ```
 
-###DLL Based - Global
+###DLL Based - Global 
   
 ```
 SET DIR=%~d0%~p0%
@@ -70,7 +70,7 @@ Found version 0.8.0.305 from C:\code\roundhouse\code_drop\RoundhousE\lib\roundho
  Versioning TestRoundhousE database with version 0.8.0.305 based on http://roundhouse.googlecode.com/svn.
 ```
 
-### TXT Based - Global
+### TXT Based - Global - v0.8.6+
   
 ```
 SET DIR=%~d0%~p0%
