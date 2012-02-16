@@ -13,7 +13,7 @@ RH subscribes to the idea of convention over configuration, which means you can 
 There is nothing new for you to learn. Start using the scripts you already know. And your DBAs already know.  
   
 ### Version Your Way
-RH versions the database how you want it versioned. You can supply it with a DLL path for it to pull the file version from. You can give it an XML file and XPath, or you can use the highest script number in the up folder. You can also just use a sequence based (non-global) form of passive versioning. See [[Versioning]].  
+RH versions the database how you want it versioned. You can supply it with a DLL path for it to pull the file version from. You can give it a TXT file containing the version, an XML file and XPath, or you can use the highest script number in the up folder. You can also just use a sequence based (non-global) form of passive versioning. See [[Versioning]].  
   
 ### Low Script Maintenance 
 RH believes in low maintenance and keeping good clean history in your source control. This means that you don’t lump everything into one folder, you put your anytime scripts (views/functions/stored procedures/etc) into their own folders and track history as you go. RH is smart enough to only run these if they are new/different from the current existing scripts in the database.  
