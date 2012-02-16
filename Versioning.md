@@ -74,7 +74,7 @@ Found version 0.8.0.305 from C:\code\roundhouse\code_drop\RoundhousE\lib\roundho
   
 ```
 SET DIR=%~d0%~p0%
-"%DIR%rh.exe" /d=bob /vf="..\version.txt" /r="http://roundhouse.googlecode.com/svn"
+"%DIR%rh.exe" /d=bob /vf="%DIR%..\..\code_drop\version.txt" /r="http://roundhouse.googlecode.com/svn"
 ```
 
 ![Global Versions](images/RhVersioningTxt.png "Global Versions")  
@@ -83,8 +83,8 @@ SET DIR=%~d0%~p0%
 ==================================================
 Versioning
 ==================================================
- Attempting to resolve version from text file ..\version.txt.
- Found version 2.30.2012.02.15.1 from ..\version.txt.
+ Attempting to resolve version from text file C:\code\roundhouse\code_drop\version.txt.
+ Found version 2.30.2012.02.15.1 from C:\code\roundhouse\code_drop\version.txt.
  Migrating TestApp from version 2.29.2012.01.26.2 to 2.30.2012.02.15.1.
  Versioning TestApp database with version 2.30.2012.02.15.1 based on http://roundhouse.googlecode.com/svn.
 ```
