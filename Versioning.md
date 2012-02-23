@@ -25,7 +25,7 @@ The method it uses here is the method that you see in other migration tools wher
     
 In the image above you notice how version is always zero. The id increments up though. When using sequence-based versioning, you look only at the ID.  
   
-### Script Number Based - Non-Global - **New in v0.8.5!** - **Fixed in v0.8.6**  
+### Script Number Based - Non-Global - v0.8.5+ - **Fixed in v0.8.6**  
   
 ```
 SET DIR=%~d0%~p0%
