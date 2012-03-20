@@ -1,15 +1,28 @@
 # RoundhousE Modes
 
-RoundhousE has three modes  
+RoundhousE has three modes which can be combined to create interesting work flows. Here are the modes:
 
-* Normal  
-* DropCreate  
-* RestoreRun  
-  
-Let's talk about what those modes mean first. These are really concepts, a way of describing what you are doing with RoundhousE, and nothing more than that. Normal is just a run of RH, DropCreate is a /drop followed by a normal run, and RestoreRun is just /restore. Hopefully that sets the stage to continue talking about RH modes.  
-  
-During initial development, it is suggested you use **DropCreate** mode. That means you execute a drop of a database and recreate it every time. This is suggested because you are working on the same script and making changes to it as you go, therefore you want that script to be able to change and RH is a migrator that by default does not allow you to change a script once it is run.  
-  
-When you go to your integration point where you can no longer drop and create a database, you run RoundhousE in **Normal** mode.  This means you are just applying new scripts (and the first time you are creating a database as well).  
-  
-Once you have gone to production, you switch from **DropCreate** to **RestoreRun** mode if your database is small enough. If not, you can continue with the idea a maintenance mode by switching to a new script name that you are making changes to. You can also backup the structure only (and some of the lookup data if you use a tool like LiteSpeed) and restore from that.  
+* **Normal**: Runs all necessary scripts. It will even create the database if necessary.
+* **DropCreate**: Drops the existing database and then executes Normal mode.
+* **RestoreRun**: Restores a backup (the baseline) into the existing database and then executes in Normal mode.
+
+## We've have never deployed to production
+
+If you are developing an application that has not yet made it into production, you will want to run in DropCreate mode. This will drop and re-create your database each time you run RH. Be sure to include scripts that insert any reference data your application requires. This mode ensures your deployments are tested in the same manner they will be executed the day you push the application to production.
+
+## Our application is now used in production
+
+Once your application has been deployed to production, you will want to take advantage of the RoundhousE's two other modes: Normal and RestoreRun.
+
+### Development, QA and Staging Deployments
+
+You will want to fully exercise your database deployment process through development, QA and staging. By the time you've made it through the deployment pipeline, you want to be confident that your scripts will work correctly against the database version *already in production*. The best way to do accomplish this is running RoundhousE in RestoreRun mode:
+
+1. Take a backup of your production database[1] and put it on a network share. This will be the baseline for development, QA and Staging deployments.
+2. When deploying releases to each of these environments, execute RoundhousE using RestoreRun mode and point it at the baseline created in step 1. In this mode, RoundehousE will restore the target database from the production database backup and then apply new migration scripts.
+
+### Production Deployments
+
+Deployments to production should be done using Normal mode. RoundhousE will simply run the necessary scripts to bring the production database up to date. After the new version has gone live, take a new backup from production and use this as your new baseline for deploying throughout the deployment pipeline.
+
+[1] _Using a true production backup may be hard for large databases or databases with sensitive data. You are simply trying to gain confidence that the scripts you are going to run on production will work as expected, so if you can't use a replica of your production database, perhaps try with a copy of a staging area that is somewhat representative of the data you typically find in production._
