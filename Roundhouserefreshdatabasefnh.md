@@ -6,6 +6,7 @@ If you use NHibernate or Fluent NHibernate to define your domain model, you can 
 <a name="notes" />
 ## Notes
 You may not have the same setup on everyone's local machine for database instances. In cases like this, you can use SQL Configuration Manager set the same client alias for everyone to use. Then you use the alias in the server parameter (which will be configurable in the next version of RefreshDatabase.FNH). Right now it is `(local)` so you might be able to set that as a client alias. See [setup an alias](http://www.mssqltips.com/sqlservertip/1620/how-to-setup-and-use-a-sql-server-alias/) and [alternate](http://geekswithblogs.net/twickers/archive/2009/12/08/136830.aspx).  
+![Example](images/RHSQLConnectionAlias.png "Example")  
   
 ## Set up
   
