@@ -33,8 +33,10 @@ We did not get Oracle working correctly over Windows Authentication yet. But you
 
 ###ConnectionString example
 ```
-Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=_SERVERNAME_)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=_SERVICENAME_)));User Id=_DatabaseName_;Password=_DatabaseName_;Pooling=False;Persist Security Info=false
+Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=_SERVERNAME_)(PORT=1521))(CONNECT_DATA=(SERVICE_NAME=_SERVICENAME_)));User Id=_DatabaseName_;Password=_DatabaseName_;Persist Security Info=false
 ```
+If one experiences problems with this approach, you may consider adding `Pooling=False;` to the connection string, but be aware of the performance considerations when using this setting.
+
 
 ## No transactional support for Oracle
 ###Auto Commit DDL
