@@ -38,6 +38,13 @@ SET DIR=%~d0%~p0%
 "%DIR%rh.exe" /d=bob /vf="sql"
 ```
   
+This uses the highest number found from the scripts in the **up** folder. This doesn't work perfectly as it is a newer versioning  
+
+#### Why is script number versioning non-global?
+The best example I can think of is two scripts with the same number `0002_UpdatesFromWorkOrder1.sql` and `0002_UpdatesFromWorkOrder2MergedAroundTheSameTimeAs1.sql`. How does this happen? Two different people working on feature branches or workorder branches and merge them in and deploy. Both only saw `001_CreateTables.sql` in the up folder so they both naturally created 0002_something to signify the next version. One has deployed their version 0002 to one instance on TEST and the other 0002 on their instance on TEST. Both are 0002 but not globally the same. 
+  
+To take this out to its logical conclusion, when the last person merges back in to go to production, they rename their script to `0003_something.sql`. So now production is on version 0003 while the TEST instance is on 0002. They might be the same, they might be different.  
+  
 ### XML Based - Global
   
 ```
