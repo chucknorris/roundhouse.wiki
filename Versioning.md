@@ -3,7 +3,7 @@
 ##Version The Way You Want
 Versioning is very important and done exactly how you want to do versioning. RH has a convention that you provide it the version number through a TXT file (uses the file contents), an XML file (and an xpath to the version) or a DLL file (uses the file version). The other thing it wants to know is the repository path (if provided). It is preferred that you version based on the same way you version your code. In this sample, versioning is done with source control revisions as the last number in the version. Notice that RH is looking at an XML file and XPath for versioning. As mentioned it can also use a DLL or a TXT file. It is intelligent enough to know the difference based on the file name from the configuration.  
   
-## Recommend Global Versioning
+### Global Versioning Recommended
 It is recommended you use a versioning technique that applies globally to all instances of your databases. Globally means that when a database is on a particular version in stage, you can guarantee that if another database is on that same version, it has all of the same scripts applied through RH (technically it could be different based on outside influences, but through normal use it is the same as far as RH scripts applied to the database).
 
 ###Defaults
@@ -26,8 +26,10 @@ The method it uses here is the method that you see in other migration tools wher
     
 In the image above you notice how version is always zero. The id increments up though. When using sequence-based versioning, you look only at the ID.  
 
-#### Why is sequence number versioning non-global?
-Since the number goes up every time you 
+#### Why is sequence number versioning non-global?  
+Since the number goes up every time you run the migrator, you could have one instance on DEV on version 10 and an instance on TEST on version 2 and they would have the same scripts applied to them. How does this happen?  
+  
+Say I create a script and run it against DEV. That takes me to version 1. Then I create 5 other scripts and run them one at a time against DEV. If you are keeping track that puts us on version 6. Now we need to apply the scripts to TEST. My first run creates the database and applies the scripts. The same 6 scripts are applied but I'm only a version 1 on TEST. That doesn't seem right. Except that it is. That's how sequence number versioning works and why it is non-global.    
   
 ### Script Number Based - Non-Global - v0.8.5+ - **Fixed in v0.8.6**  
   
