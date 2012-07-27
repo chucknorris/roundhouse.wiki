@@ -12,6 +12,9 @@ RH subscribes to the idea of convention over configuration, which means you can 
 ### Plain Old SQL Scripts  
 There is nothing new for you to learn. Start using the scripts you already know. And your DBAs already know.  
   
+### Migrations Engine, Not Migrations Framework
+RH is a sql migrations engine, not in itself a migrations framework. That means you can use any migrations framework you want as long as the framework can generate SQL Script files. This means that you can use NHibernate's Schema Create/Update (see [[RoundhouseRefreshDatabaseFNH]]), Entity Framework Migrations (working on Refresh Database package for that), [Fluent Migrator](https://github.com/schambers/fluentmigrator/wiki), or any of the other code based migrations frameworks.  
+  
 ### Version Your Way
 RH versions the database how you want it versioned. You can supply it with a DLL path for it to pull the file version from. You can give it a TXT file containing the version, an XML file and XPath, or you can use the highest script number in the up folder. You can also just use a sequence based (non-global) form of passive versioning. See [[Versioning]].  
   
