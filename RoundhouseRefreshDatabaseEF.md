@@ -18,21 +18,83 @@ You may not have the same setup on everyone's local machine for database instanc
 1. Use NuGet to install `roundhouse.refreshdatabase.ef`.  
 1. Set the start up program to `RefreshDatabase.Main()`.  
 1. Add a project reference to your application's DLL that has the Code Migrations.  
-1. Open Set up the following code (already at the top of RefreshDatabase.cs): 
+1. Open RefreshDatabaseParameters.cs and make adjustements: 
  
 ```c#
-private static bool _isThisInitialDevelopment = true; //are you in greenfield or have you been to production?  
-private static string _nameOfScript = "0001_CreateTables_NH.sql"; //"0002_AlterTables_NH.sql" //name of the script that will be created by nhibernate SchemaExport/SchemaUpdate - this will change the most over time as you move into maintenance  
-//roundhouse information  
-private static string _databaseName = "__REPLACE__"; //name of your database on your local default instance
-private static string _pathToSqlScripts = @"..\..\..\__REPLACE__"; //This is the path to your scripts folder where Up/Views/Functions/Sprocs are the next folder below. This is a relative path from bin\Debug. The three sets of parent folders already here should get it out of your project folder so you can traverse into the database project folder.
-private static string _repositoryPath = "__REPLACE__"; //The path to your source control repository. Used only for information sake.  
-//restore   
-private static bool _restoreDuringMaintenance = true; //you want to restore if you have a production backup that is small enough. Otherwise you get into a bit more advanced scenario that this package doesn't cover well
-private static string _pathToRestore = @"\\\\__REPLACE__.bak"; //this is the path to the restore file, likely on the network so everyone can get to it  
-//Note: Add a reference to the project that has the Mappings/Conventions  
-private static string _mappingsAssemblyPath = @".\__REPLACE__.dll"; //After adding a reference, the file will be in the build directory, so you can just add the name of the dll here.  
-private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you don't have a conventions assembly, just use the same DLL you just used for mappings.  
+/// <summary>
+/// Should we drop the database prior to running? You want this to continue making changes to the same script
+/// </summary>
+public static bool DropDatabaseFirst = true;
+
+/// <summary>
+/// Should we restore the database from a backup prior to running?
+/// You want to restore if you have a production backup that is small enough. 
+/// Otherwise you get into a bit more advanced scenario that this package doesn't cover well
+/// </summary>
+public static bool RestoreDatabase = false;
+
+/// <summary>
+/// This is the path to your scripts folder where Up/Views/Functions/Sprocs are the next folder below. This is a relative path from bin\Debug. The three sets of parent folders already here should get it out of your project folder so you can traverse into the database project folder. 
+/// </summary>
+public static string PathToSqlScripts = @"..\..\..\__NAME__.Database\__NAME__";
+
+/// <summary>
+/// The path to your source control repository. Used only for information sake.
+/// </summary>
+public static string RepositoryPath = "https://github.com/__NAME__/";
+
+
+/// <summary>
+/// This is the path to the restore file, likely on the network so everyone can get to it
+/// </summary>
+public static string PathToRestore = @"\\nowhere\to\befound.bak";
+
+/// <summary>
+/// The is the custom options for the restore, like moving logical files to the correct location
+/// </summary>
+public static string RestoreCustomOptions = @"MOVE '__NAME__' TO 'C:\Program Files\Microsoft SQL Server\MSSQL10.SQLEXPRESS\MSSQL\DATA\{{DatabaseName}}.mdf', MOVE '__NAME___log' TO 'C:\Program Files\Microsoft SQL Server\MSSQL10.SQLEXPRESS\MSSQL\DATA\{{DatabaseName}}_log.ldf'";
+
+/// <summary>
+/// Add a reference to the migrations assembly. After adding a reference, the file will be in the build directory, so you can just add the name of the dll here.
+/// </summary>
+public static string MigrationsAssemblyPath = @".\__NAME__.dll";
+
+/// <summary>
+/// The database information
+/// </summary>
+public static class Database
+{
+    /// <summary>
+    /// Name of your database - hopefully on your local default instance
+    /// </summary>
+    public static string Name = "__NAME__";
+    /// <summary>
+    /// This is the server, it is highly recommended that this is either . or .\SQLExpress
+    /// </summary>
+    public static string Server = @".";
+
+    /// <summary>
+    /// The user name for the connection string - leave blank for SSPI=true
+    /// </summary>
+    public static string UserName = "";
+
+    /// <summary>
+    /// The user password for the connection string. If the UserName is blank this will not be used.
+    /// </summary>
+    public static string UserPassword = "";
+
+    /// <summary>
+    /// Gets the connection string.
+    /// </summary>
+    /// <returns>The connection string</returns>
+    public static string GetConnectionString()
+    {
+        return string.Format("Data Source={0};Initial Catalog={1};{2}", 
+            Server, 
+            Name, 
+            UserName == string.Empty ? "Integrated Security=SSPI;" : string.Format("User Id={0};Password={1}", UserName, UserPassword));
+    }
+}  
 ```  
   
 ## Running it
