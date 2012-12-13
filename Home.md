@@ -41,6 +41,7 @@ RoundhousE integrates with the following database types:
 
 ## Running RoundhousE
 [[RoundhousE Modes|RoundhousEModes]]  
+[[Speed up Your Development with RoundhousE in Visual Studio!|RefreshDatabase]]
 [[RoundhousE + NHibernate == Rebuild Your Database Inside Visual Studio!|RoundhousERefreshDatabaseFNH]] - Speed up your Development!
   
 ## Get RoundhousE
