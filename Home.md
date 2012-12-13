@@ -41,7 +41,7 @@ RoundhousE integrates with the following database types:
 
 ## Running RoundhousE
 [[RoundhousE Modes|RoundhousEModes]]  
-[[Speed up Your Development with RoundhousE in Visual Studio!|RefreshDatabase]]  
+[[Refresh Database - Speed up Your Development with RoundhousE in Visual Studio!|RefreshDatabase]]  
   
 ## Get RoundhousE
 [[Ways to get RoundhousE|GetRoundhousE]]  
