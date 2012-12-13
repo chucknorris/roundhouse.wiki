@@ -43,7 +43,6 @@ public static string PathToSqlScripts = @"..\..\..\__NAME__.Database\__NAME__";
 /// </summary>
 public static string RepositoryPath = "https://github.com/__NAME__/";
 
-
 /// <summary>
 /// This is the path to the restore file, likely on the network so everyone can get to it
 /// </summary>
@@ -68,6 +67,7 @@ public static class Database
     /// Name of your database - hopefully on your local default instance
     /// </summary>
     public static string Name = "__NAME__";
+
     /// <summary>
     /// This is the server, it is highly recommended that this is either . or .\SQLExpress
     /// </summary>
@@ -98,11 +98,10 @@ public static class Database
 ```  
   
 ## Running it
-1. Whenever you have made mappings/conventions changes to your project or have updated database sql files, you can just run the project you created for instant local feedback.  
+1. Whenever you have added a new migration to your project or have updated any database sql files, you can just run the project you created for instant local feedback.  
 1. Right click on the project and select Debug -> Start new instance.  
 1. Watch it run. If any errors occur, you will be able to see them in the console or in the database it was working with under the ScriptsRunErrors table.  
 1. If the errors occur with the schema generation, hopefully that hangs in the console long enough for you to decipher what is wrong.  
 
 ## Notes
-1. If there are certain things you don't want SchemaExport/SchemaUpdate to generate, in the mapping class you can add this line in the constructor: `SchemaAction.None();`
-1. If you are using NHibernate Mappings, you add this to the HBM file: `<class name="yourClassName" schema-action="none">`
+1. There is a video and blog post showing this in action. Please see [Refresh Database - Speed up your development cycles](http://ferventcoder.com/archive/2012/12/12/refresh-databasendashspeed-up-your-development-cycles.aspx)
