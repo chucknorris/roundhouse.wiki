@@ -43,3 +43,4 @@ private static string _conventionsAssemblyPath = @".\__REPLACE__.dll"; //If you 
 ## Notes
 1. If there are certain things you don't want SchemaExport/SchemaUpdate to generate, in the mapping class you can add this line in the constructor: `SchemaAction.None();`
 1. If you are using NHibernate Mappings, you add this to the HBM file: `<class name="yourClassName" schema-action="none">`
+1. There is a video and blog post showing this in action. Please see [Refresh Database - Speed up your development cycles](http://ferventcoder.com/archive/2012/12/12/refresh-databasendashspeed-up-your-development-cycles.aspx)
