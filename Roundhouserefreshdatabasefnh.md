@@ -1,4 +1,4 @@
-# RoundhousE + NHibernate == Rebuild Your Database without leaving Visual Studio!   
+## RoundhousE + NHibernate == Rebuild Your Database without leaving Visual Studio!   
 
 ## Introduction
 If you use NHibernate or Fluent NHibernate to define your domain model, you can use it to generate your sql scripts as well. There is a NuGet package [RoundhousE.RefreshDatabase.FNH](http://nuget.org/list/Packages/roundhouse.refreshdatabase.fnh) that brings some code to a console application (x86) to allow you to generate your SQL file and apply it to your local database immediately!
