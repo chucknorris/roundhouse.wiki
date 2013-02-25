@@ -22,10 +22,10 @@ There are two methods to structure your scripts.
 DECLARE @Name VarChar(100),@Type VarChar(20), @Schema VarChar(20)
 SELECT @Name = 'usp_GetAllThis', @Type = 'PROCEDURE', @Schema = 'ss'
 
-IF EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(@Schema + '.' +  @Name))  
-EXECUTE('DROP ' + @Type + ' ' + @Schema + '.' + @Name)
+IF EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID('[' + @Schema + '].[' + @Name + ']'))  
+EXECUTE('DROP ' + @Type + ' [' + @Schema + '].[' + @Name + ']')
 
-PRINT 'Creating ' + @Type + ' ' + @Schema + '.' + @Name
+PRINT 'Creating ' + @Type + ' [' + @Schema + '].[' + @Name + ']'
 GO
 
 CREATE PROCEDURE [ss].[usp_GetAllThis] 
