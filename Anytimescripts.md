@@ -42,7 +42,7 @@ SELECT @Name = 'usp_GetAllThis', @Type = 'PROCEDURE', @Schema = 'ss'
 IF NOT EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID('[' + @Schema + '].[' + @Name + ']'))
 EXECUTE('CREATE ' + @Type + ' [' + @Schema + '].[' + @Name + '] AS SELECT * FROM sys.objects'
 
-PRINT 'Updating ' + @Type + ' [' + @Schema + '].[' + @Name + ']'
+PRINT 'Creating/Updating ' + @Type + ' [' + @Schema + '].[' + @Name + ']'
 GO
 
 /* Then all you do is set up alter like below */
