@@ -22,9 +22,11 @@ There are two methods to structure your scripts.
 DECLARE @Name VarChar(100),@Type VarChar(20), @Schema VarChar(20)
 SELECT @Name = 'usp_GetAllThis', @Type = 'PROCEDURE', @Schema = 'ss'
 
-IF EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(@Schema + '.' +  @Name))  EXECUTE('DROP ' + @Type + ' ' + @Schema + '.' + @Name)
-GO
+IF EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID(@Schema + '.' +  @Name))  
+EXECUTE('DROP ' + @Type + ' ' + @Schema + '.' + @Name)
+
 PRINT 'Creating ' + @Type + ' ' + @Schema + '.' + @Name
+GO
 
 CREATE PROCEDURE [ss].[usp_GetAllThis] 
 /* your procedure guts here */
@@ -50,6 +52,27 @@ GO
 
 ALTER PROCEDURE [ss].[usp_GetAllThis] 
 /* your procedure guts here */
+```
+
+### Indexes
+```sql
+DECLARE @Name VarChar(100),@TableName VarChar(100),@TableSchema VarChar(20)
+SELECT @Name = 'IX_SomeTable_SomeColumns',@TableName='SomeTable', @TableSchema = 'dbo'
+
+IF  EXISTS (SELECT * FROM sys.indexes WHERE object_id = OBJECT_ID('[' + @TableSchema + '].[' + @TableName + ']') AND UPPER(name) = UPPER(@Name))
+EXECUTE('DROP INDEX [' + @Name + '] ON [' + @TableSchema + '].[' + @TableName + '] WITH ( ONLINE = OFF )')
+
+PRINT 'Creating index [' + @Name + '] on table [' + @TableSchema + '].[' + @TableName + ']'
+GO
+
+CREATE INDEX [IX_SomeTable_SomeColumns] ON [shema].[tablename]
+(
+/* your index guts here */
+)
+
+/* optional where in SQL Server
+WHERE [SomeColumn] IS NOT NULL
+*/
 ```
   
 ## Related
