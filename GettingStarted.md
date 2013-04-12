@@ -1,7 +1,7 @@
 #Getting Started
 
 ##Introduction
-Welcome to RoundhousE (RH)! RH is one of the most intelligent database change management (also known as migration framework) OSS tools out there. Over the next couple of chapters you are going to learn how to effectively use RoundhousE to solve the complex business problem of managing change for your database. You will see that RH makes it really easy and as you learn the tool, you will wonder how you ever used anything else.  
+Welcome to RoundhousE (RH)! RH is one of the most intelligent database change management tools out there. Over the next couple of chapters you are going to learn how to effectively use RoundhousE to solve the complex business problem of managing change for your database. You will see that RH makes it really easy and as you learn the tool, you will wonder how you ever used anything else.  
 
 ##Prerequisites
 ###Database Installed
