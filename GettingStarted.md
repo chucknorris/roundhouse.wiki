@@ -35,8 +35,10 @@ The convention here is the common application data folder on a machine followed 
 
 In the folder we see two things:  
 ![Run Output Folder contains items it ran and the change log](images/RunOutput2.png "The run output folder contains items it ran and the migration change log")  
-The migration log (roundhouse.changes.log) and the actual sql files that it ran get dropped into the itemsRan folder.  
+
+The migration log (`roundhouse.changes.log`) and the actual sql files that it ran get dropped into the `itemsRan` folder.  
 ![First Migration itemsRan folder items](images/RhOutputFolders.png "this is what's in the itemsRan folder on first migration")  
+
 You can see that on a first time run, it's pretty much a mirror of what you have in your sql migrations folder.
   
 Let's take a look at that change log file more in depth.  
