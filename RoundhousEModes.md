@@ -10,7 +10,7 @@ RoundhousE has three modes which can be combined to create interesting work flow
   
 These are actually workflows. In a **Normal** mode/workflow, you just execute RH without restore configured. In **RestoreRun** mode, you execute RH with restore options configured. The one that seems to trip up most new people is understanding **DropCreate** mode, but it's simply a run that has `/drop` specified followed by a normal run.  
   
-## We've have never deployed to production
+## We have never deployed to production
 
 If you are developing an application that has not yet made it into production, you will want to run in DropCreate mode. This will drop and re-create your database each time you run RH. Be sure to include scripts that insert any reference data your application requires. This mode ensures your deployments are tested in the same manner they will be executed the day you push the application to production.
 
