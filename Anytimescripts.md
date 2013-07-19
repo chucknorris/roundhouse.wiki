@@ -2,6 +2,7 @@
 
 ## Folders
 * AlterDatabase - **New in v0.8.5!**
++ RunBeforeUp - **New in v0.8.6!**
 * RunFirstAfterUpdate
 * Functions
 * Views
