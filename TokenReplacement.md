@@ -7,3 +7,7 @@ This is not case sensitive.
 
 ## Notes
 Using token replacment in your scripts locks those scripts into RoundhousE. I would use something like this VERY sparingly.
+
+## Questions
+* What built-in tokens are available?
+* Are user-defined tokens available? If so, where do we define them?
