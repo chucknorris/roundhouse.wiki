@@ -69,7 +69,7 @@ See [[Versioning]]
 * --drop | **Drop** - This instructs RH to remove a database and not run migration scripts. Defaults to `false`.
 * --dc, --dnc, --donotcreatedatabase | **DoNotCreateDatabase** - This instructs RH to not create a database if it does not exists. Defaults to `false`.
 * -w, --warnononetimescriptchanges | **WarnOnOneTimeScriptChanges** - Instructs RH to execute changed one time scripts (DDL/DML in Up folder) that have previously been run against the database instead of failing. A warning is logged for each one time scripts that is rerun. Defaults to `false`.
-* --disableoutput | **DisableoOutput** - Disable output of backups, items ran, permissions dumps, etc. Log files are kept. Useful for example in CI environment. Defaults to `False`.
+* --disableoutput | **DisableOutput** - Disable output of backups, items ran, permissions dumps, etc. Log files are kept. Useful for example in CI environment. Defaults to `False`.
 * --silent, --ni, --noninteractive | **Silent** - tells RH not to ask for any input when it runs. Defaults to `false`.
 * -t, --trx, --transaction, --wt, --withtransaction | **WithTransaction** - This instructs RH to run inside of a transaction. Defaults to `false`.
 * --simple | **RecoveryModeSimple** - This instructs RH to set the database recovery mode to simple recovery. Only works with SqlServer. Defaults to `false`.
