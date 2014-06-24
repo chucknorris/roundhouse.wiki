@@ -9,5 +9,5 @@ This is not case sensitive.
 Using token replacment in your scripts locks those scripts into RoundhousE. I would use something like this VERY sparingly.
 
 ## Questions
-* What built-in tokens are available?
-* Are user-defined tokens available? If so, where do we define them?
+* What built-in tokens are available? Would love to know this.
+* Are user-defined tokens available? If so, where do we define them? Would love to know this.
