@@ -31,7 +31,7 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 * -o, --output, --outputpath=VALUE | **OutputPath** - This is where everything related to the migration is stored. This includes any backups, all items that ran, permission dumps, logs, etc. Defaults to a special folder, common application data with roundhouse as subdirectory, i.e. `C:\ProgramData\ChuckNorris\RoundhousE`.
 
 ### Database Creation/Alter
-* --cds, --createdatabasescript, --createdatabasecustomscript=VALUE | **CreateDatabaseCustomScript** - This instructs RH to use this script for creating a database instead of the default based on the SQLType.
+* --cds, --createdatabasescript, --createdatabasecustomscript=VALUE | **CreateDatabaseCustomScript** - This instructs RH to use this script for creating a database instead of the default based on the SQLType. See [[CustomCreateDatabase]] for information related to using this.
 
 ### Versioning
 See [[Versioning]]  
