@@ -38,6 +38,7 @@ RoundhousE integrates with the following database types:
 [[Everytime Scripts|EverytimeScripts]] - The permissions folder & specifically named scripts  
 [[Environment Scripts|EnvironmentScripts]] - Specifically named scripts  
 [[Token Replacement|TokenReplacement]]  
+[[Script Order|RoundhousE-Script-Order]] - Shows the order in which different script types run
 
 ## Running RoundhousE
 [[RoundhousE Modes|RoundhousEModes]]  
