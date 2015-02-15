@@ -59,7 +59,7 @@
 <code>--viewsfoldername=&lt;VALUE&gt;</code></td></tr>
 <tr>
   <td valign="top">8</td>
-  <td valign="top">Stored Procedure<br />Default: <code>.\sproc</code></td>
+  <td valign="top">Stored Procedure<br />Default: <code>.\sprocs</code></td>
   <td>
 <code>--sp=&lt;VALUE&gt;</code><br />
 <code>--sprocs=&lt;VALUE&gt;</code><br />
@@ -83,7 +83,7 @@
 <code>--runAfterOtherAnyTimeScriptsfoldername=&lt;VALUE&gt;</code></td></tr>
 <tr>
   <td valign="top">11</td>
-  <td valign="top">Permission<br />Default: <code>.\permissions</code></td>
+  <td valign="top">Permission<br />Default: <code>.\permissions</code><br />NOTE: Scripts execute every run</td>
   <td>
 <code>-p=&lt;VALUE&gt;</code><br />
 <code>--permissions=&lt;VALUE&gt;</code><br />
