@@ -9,7 +9,7 @@ RoundhousE is an automated database deployment (change management) system that a
 **“Because everyone wants to kick their database, but sometimes kicking your database is a good thing!”**
 
 ## What is RoundhousE?
-RoundhousE (RH) is a database migrations engine that uses plain old SQL Scripts to transition a database from one version to another. RoundhousE currently works with Oracle, SQL Server (2000/2005/2008/Express), Access, MySQL, SQLite and PostgreSQL. It comes in the form of a tool, MSBuild, and an embeddable DLL. While someone is working on a GUI, there is no visual tool at the current time.  
+RoundhousE (RH) is a database migrations engine that uses plain old SQL Scripts to transition a database from one version to another. RoundhousE currently works with Oracle, SQL Server (2000/2005/2008/2012/Express), Access, MySQL, SQLite and PostgreSQL. It comes in the form of a tool, MSBuild, and an embeddable DLL. While someone is working on a GUI, there is no visual tool at the current time.  
   
 RH is a sql migration engine. It is not a migrations framework. You can use whatever migrations framework you want with RoundhousE as long as it can generate SQL files.  
   
@@ -20,7 +20,7 @@ See [[Features]] to learn what separates RoundhousE from other migration framewo
 RoundhousE integrates with the following database types:  
  
 * SQLServer 2000 (database type is `sql2000`)  
-* SQLServer 2005/2008 including express editions (database type is `sqlserver` and also the default)  
+* SQLServer 2012/2008/2005 including express editions (database type is `sqlserver` and also the default)  
 * [[Oracle]] 9i/10g/11g (database type is `oracle`)  
 * MySQL (database type is `mysql`) - **New in v0.8.5!**  
 * PostgreSQL (database type is `postgres`) - **New in v0.8.5!**  
