@@ -35,8 +35,9 @@ This shows how to specify the command followed by a pipe (“|”), the option n
 
 ### Versioning
 See [[Versioning]]  
-  
+
 * -r, --repo, --repositorypath=VALUE | **RepositoryPath** - The repository. A string that can be anything. Used to track versioning along with the version. Defaults to `null`.
+* -v, --version=VALUE | **Version** - Specify the version directly instead of looking in a file. If present, ignores file version options.
 * --vf, --versionfile=VALUE | **VersionFile** - Either a .XML file, a .DLL or a .TXT file that a version can be resolved from. Defaults to `_BuildInfo.xml`.
 * --vx, --versionxpath=VALUE | **VersionXPath** - Works in conjunction with an XML version file. Defaults to `//buildInfo/version`.
 
