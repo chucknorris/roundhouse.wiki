@@ -17,7 +17,9 @@ Anytime scripts are scripts that are run anytime they have changes. That means R
 
 There are two methods to structure your scripts.  
 
-1. Drop/Create - this methodology will destroy permissions, but is easier to implement. If you are using this method, be aware that you will be dropping any item level permissions and will need to reapply them after you run. What does it look like with SQL Server?  
+### Drop/Create
+
+This methodology will destroy permissions, but is easier to implement. If you are using this method, be aware that you will be dropping any item level permissions and will need to reapply them after you run. What does it look like with SQL Server?  
 
 ```sql
 DECLARE @Name VarChar(100),@Type VarChar(20), @Schema VarChar(20)
@@ -33,7 +35,9 @@ CREATE PROCEDURE [ss].[usp_GetAllThis]
 /* your procedure guts here */
 ```
   
-1. Create If Not Exists / Alter - this method is better for making non-permission destructive changes. What does that look like with SQL Server?   
+### Create If Not Exists / Alter
+
+This method is better for making non-permission destructive changes. What does that look like with SQL Server?   
   
 ```sql  
 /* This is the create if not exists part */  
