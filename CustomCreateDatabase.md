@@ -1,4 +1,4 @@
-You can instruct RH to use a custom script to create a database instead of the default scripts that it uses. You want to use this when you have a special way of creating databases that may very from the norm, like adding multiple disk locations, etc.
+You can instruct RH to use a custom script to create a database instead of the default scripts that it uses. You want to use this when you have a special way of creating databases that may vary from the norm, like adding multiple disk locations, etc.
 
 
 ### Return 1 IF Script Creates Database
