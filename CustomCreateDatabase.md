@@ -11,6 +11,9 @@ When using CustomCreateDatabase, if your script creates a database, it should re
 In CreateDatabase.sql
 ```
 
+//this example restores from a common backup, if the target database name doesn't exist
+//The tokenised DatabaseName parameter is passed from Roundhouse
+
 USE master
 DECLARE @Created bit
 SET @Created = 0
