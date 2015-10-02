@@ -5,6 +5,10 @@ You can instruct RH to use a custom script to create a database instead of the d
 When using CustomCreateDatabase, if your script creates a database, it should return a value of 1. Otherwise any scripts you have in the `runaftercreate` folder will not be run.
 
 
+
+`rh.exe [options] -cds CreateDatabase.sql`
+
+In CreateDatabase.sql
 ```
 
 USE master
