@@ -40,3 +40,13 @@ Since direct changes to a prod database are a matter of fact, it just needs a li
 We had production database backups, scrubbed database backups if there was sensitive data, and if the database backup was very large, we would also have a scrubbed backup that introduced only schema and some database tables and possibly some pared down data.
 
 Because we were using RoundhousE and RestoreRun mode, our developers would always start from the latest backup, so it would restore the backup locally and apply only the latest changes. That way even those changes added that were urgent and only applied to production, we would have on the next refresh of the database locally, plus any changes we had that had not yet hit production.
+
+
+### How do I Keep My Local Development Database in Sync?
+
+Simple, it's a local Console project in Visual Studio that uses one of the following Refresh Database projects:
+
+ * https://github.com/chucknorris/roundhouse/wiki/RoundhouseRefreshDatabaseEF
+ * https://github.com/chucknorris/roundhouse/wiki/Roundhouserefreshdatabasefnh
+
+**Note:** You don't need a migrations framework actually set up to take advantage of RefreshDatabase. You can remove the migrations pieces from either of those, but still set up the ideas of either of the two (the EF one is more updated and recommended for setting it up).
