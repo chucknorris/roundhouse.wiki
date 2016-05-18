@@ -20,7 +20,7 @@ Once your application has been deployed to production, you will want to take adv
 
 ### Development, QA and Staging Deployments
 
-You will want to fully exercise your database deployment process through development, QA and staging. By the time you've made it through the deployment pipeline, you want to be confident that your scripts will work correctly against the database version *already in production*. The best way to do accomplish this is running RoundhousE in RestoreRun mode:
+You will want to fully exercise your database deployment process through development, QA and staging. By the time you've made it through the deployment pipeline, you want to be confident that your scripts will work correctly against the database version ***already in production***. The best way to accomplish this is running RoundhousE in RestoreRun mode:
 
 1. Take a backup of your production database[1] and put it on a network share. This will be the baseline for development, QA and Staging deployments.
 2. When deploying releases to each of these environments, execute RoundhousE using RestoreRun mode and point it at the baseline created in step 1. In this mode, RoundehousE will restore the target database from the production database backup and then apply new migration scripts.
