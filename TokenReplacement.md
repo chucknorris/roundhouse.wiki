@@ -6,7 +6,7 @@ Any value that is in the configuration can be tokenized in the scripts.
 This is not case sensitive.
 
 ## Notes
-Using token replacment in your scripts locks those scripts into RoundhousE. I would use something like this VERY sparingly.
+Using token replacement in your scripts locks those scripts into RoundhousE. I would use something like this VERY sparingly.
 
 ## Supported Tokens
 The supported tokens are defined by the public properties of `roundhouse.infrastructure.app.ConfigurationPropertyHolder`
