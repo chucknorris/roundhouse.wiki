@@ -45,7 +45,7 @@ DECLARE @Name VarChar(100),@Type VarChar(20), @Schema VarChar(20)
 SELECT @Name = 'usp_GetAllThis', @Type = 'PROCEDURE', @Schema = 'ss'
 
 IF NOT EXISTS (SELECT * FROM dbo.sysobjects WHERE id = OBJECT_ID('[' + @Schema + '].[' + @Name + ']'))
-EXECUTE('CREATE ' + @Type + ' [' + @Schema + '].[' + @Name + '] AS SELECT * FROM sys.objects'
+EXECUTE('CREATE ' + @Type + ' [' + @Schema + '].[' + @Name + '] AS SELECT * FROM sys.objects')
 
 PRINT 'Creating/Updating ' + @Type + ' [' + @Schema + '].[' + @Name + ']'
 GO
