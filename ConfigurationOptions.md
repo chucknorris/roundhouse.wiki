@@ -70,6 +70,7 @@ See [[Versioning]]
 * --drop | **Drop** - This instructs RH to remove a database and not run migration scripts. Defaults to `false`.
 * --dc, --dnc, --donotcreatedatabase | **DoNotCreateDatabase** - This instructs RH to not create a database if it does not exists. Defaults to `false`.
 * -w, --warnononetimescriptchanges | **WarnOnOneTimeScriptChanges** - Instructs RH to execute changed one time scripts (DDL/DML in Up folder) that have previously been run against the database instead of failing. A warning is logged for each one time scripts that is rerun. Defaults to `false`.
+* --warnandignoreononetimescriptchanges | **WarnAndIgnoreOnOneTimeScriptChanges** - Instructs RH to ignore and update the hash of changed one time scripts (DDL/DML in Up folder) that have previously been run against the database instead of failing. A warning is logged for each one time scripts that is rerun. Defaults to false.
 * --disableoutput | **DisableOutput** - Disable output of backups, items ran, permissions dumps, etc. Log files are kept. Useful for example in CI environment. Defaults to `False`.
 * --silent, --ni, --noninteractive | **Silent** - tells RH not to ask for any input when it runs. Defaults to `false`.
 * -t, --trx, --transaction, --wt, --withtransaction | **WithTransaction** - This instructs RH to run inside of a transaction. Defaults to `false`.
@@ -80,3 +81,6 @@ See [[Versioning]]
 * --searchallinsteadoftraverse, --searchallsubdirectoriesinsteadoftraverse | **SearchAllSubdirectoriesInsteadOfTraverse** - Each Migration folder's subdirectories are traversed by default. This option pulls back scripts from the main directory and all subdirectories at once. Defaults to `false`. **New in v0.8.5!**  
 * --baseline | **Baseline** - This instructs RH to create an insert for its recording tables, but not to actually run anything against the database. Use this option if you already have scripts that have been run through other means (and BEFORE you start the new ones).
 * --dryrun | **DryRun** - This instructs RH to log what would have run, but not to actually run anything against the database. Use this option if you are trying to figure out what RH is going to do.
+* --isuptodate | **IsUpToDate** - This option prints whether there are any database updates or not, without actually running them. Other output except errors is disabled, to make it easy to use in scripts.
+* --defaultencoding=VALUE | **DefaultEncoding** - Default encoding to use for loading script file from disk if file doesn't contain BOM. For the list of possible values see the column Name in table listed in .NET [Encoding class documentation](https://msdn.microsoft.com/en-us/library/system.text.encoding(v=vs.110).aspx). Defaults to UTF-8
+* --cf, --configfile, --configurationfile=VALUE | **ConfigurationFile** - Loads configuration options from a JSON file
