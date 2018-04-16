@@ -213,3 +213,5 @@ RoundhousE v0.8.0.305 has kicked your database (TestRoundhousE)! You are now at 
 ```
 The last thing RH does is report success. It also tells you where you can find the changes it made in an output folder.  
   
+## Notes
+If RoundhousE encounters an error - it will ROLLBACK any transactions pending.
