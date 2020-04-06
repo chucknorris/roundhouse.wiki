@@ -11,7 +11,7 @@ Using token replacement in your scripts locks those scripts into RoundhousE. I w
 ## Supported Tokens
 The supported tokens are defined by the public properties of `roundhouse.infrastructure.app.ConfigurationPropertyHolder`
 
-https://github.com/chucknorris/roundhouse/blob/master/product/roundhouse/infrastructure.app/ConfigurationPropertyHolder.cs
+https://github.com/chucknorris/roundhouse/blob/master/product/roundhouse.core/infrastructure.app/ConfigurationPropertyHolder.cs
  
 ## Questions
 * Are user-defined tokens available? If so, where do we define them? Would love to know this.
