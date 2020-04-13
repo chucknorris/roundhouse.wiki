@@ -6,8 +6,8 @@ Welcome to RoundhousE (RH)! RH is one of the most intelligent database change ma
 ## Prerequisites
 ### Database Installed
 Whatever database you are going to use, be it SQL Server or be it MySQL, needs to be installed so you can do database change management.   
-### .NET Framework 3.5  
-You will also need to have the .NET framework installed. Currently RH uses 3.5.  
+### .NET
+You will also need to have a .NET framework/runtime installed. Currently RH supports .NET Framework 4.6.1 and .NET Core 2.1
 ### Other Prerequisites
 The install agent (usually a person running `rh`) needs to be able to create databases on the database (which usually means SA).
 
