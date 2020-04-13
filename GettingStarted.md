@@ -45,7 +45,7 @@ Let's take a look at that change log file more in depth.
 
 ### RoundhousE Migration Process
 RH goes through several stages when it runs. Let's take a look at the change log file and talk about each part of the migration process.  
-####Information Stage
+#### Information Stage
 
 ```
 Running RoundhousE v0.8.0.305 against (local) - TestRoundhousE.
