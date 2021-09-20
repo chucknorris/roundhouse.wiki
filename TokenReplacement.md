@@ -13,5 +13,11 @@ The supported tokens are defined by the public properties of `roundhouse.infrast
 
 https://github.com/chucknorris/roundhouse/blob/master/product/roundhouse.core/infrastructure.app/ConfigurationPropertyHolder.cs
  
-## Questions
-* Are user-defined tokens available? If so, where do we define them? Would love to know this.
+## User defined tokens
+User defined tokens are supported for token replacement. You can add user defined tokens using the --ut or --usertokens switch. The user defined token is defined in `key=value` pairs. You can define multiple user defined tokens separated with semicolon.
+
+Example:
+`--ut=MyTablePrefix=local;MyOtherToken=OtherValue`
+
+The tokens can then be used for token replacement in scripts:
+`ALTER TABLE {{MyTablePrefix}}_TableName` will become `ALTER TABLE local_TableName`
